@@ -39,50 +39,51 @@ Counterexamples to the Wang--Xia fourth-order\\
 Steklov conjecture in every dimension\par}
 \vspace{6pt}{\large Zirun Nie\par}
 {\small Qiuzhen College, Tsinghua University\par}
-\vspace{3pt}Version 1.0, 28 December 2026
+\vspace{3pt}Version 2.0, 28 December 2026
 \end{center}
 
 \noindent\textbf{Abstract.}
-We construct counterexamples to the fourth-order Steklov conjecture of
-Qiaoling Wang and Changyu Xia in every dimension $n\ge2$, on real analytic
-strictly convex domains in Euclidean space and in round spheres of any
-prescribed positive curvature.
-Under nonnegative Ricci curvature and a positive lower bound $\kappa$ on the
-boundary principal curvatures, they proposed
-$\xi_1\ge (n+2)\kappa\lambda_1(\partial M)/(n-1)$.
-We show that the best coefficient lies between $n/(n-1)$ and
-$n/(n-1)+1/(16n^2)+O(n^{-3})$.
-The coefficient $n/(n-1)$ in the underlying Neumann trace inequality is
-sharp in each fixed dimension. On a round sphere the optimal Steklov
-coefficient in a ball of radius $r$ converges to the Euclidean one
-as $r\downarrow0$.
-After rescaling, our domains collapse to an interval. A quadratic correction across the
-sections enforces the Neumann condition and makes the Hessian asymptotically
-pure trace. An independent lower bound for the boundary spectral gap
-controls the loss in passing to the Steklov eigenvalue.
+We construct real analytic strictly convex Euclidean counterexamples
+to the Wang--Xia fourth-order Steklov conjecture in every dimension
+$n\ge2$ and determine the sharp order of the gap above the Xia--Wang
+lower bound. Let $C_n$ be the infimum of
+$\xi_1/(\kappa\lambda_1(\partial M))$ for nonnegative Ricci curvature
+and boundary principal curvatures at least $\kappa>0$.
+The proposed coefficient was $(n+2)/(n-1)$. We prove
+\[
+ \frac{c}{n^2}\le C_n-\frac{n}{n-1}
+ \le\frac{1}{16n^2}+O(n^{-3})
+\]
+with an absolute $c>0$ in the lower bound for all $n\ge2$.
+In particular $2.0001\le C_2<2.002058$.
+The coefficient $n/(n-1)$ is sharp in the underlying Neumann
+trace inequality. After rescaling, our domains collapse to an
+interval. We identify the limiting profiles of Euclidean
+near-extremizers of the trace inequality. For the lower bound
+in the full Riemannian class, a localized identity for the
+trace-free Hessian compares the boundary and interior energies
+without geometric compactness assumptions. We also prove a
+Gaussian limit for high-dimensional near minimizers under the
+boundary gradient energy measure.
 
 \section{The fourth-order Steklov inequality}
 
-Let $M^n$ be a compact connected smooth Riemannian manifold with nonempty
-smooth boundary, $n\ge2$. Take $\Delta=\Div\nabla$, let $\nu$ be the outward
-unit normal and write $\II(X,Y)=\langle\nabla_X\nu,Y\rangle$. Assume that
+Let $M^n$ be a compact connected smooth Riemannian manifold with
+nonempty smooth boundary, $n\ge2$. Take $\Delta=\Div\nabla$, let
+$\nu$ be the outward unit normal and use the convention
+$\II(X,Y)=\langle\nabla_X\nu,Y\rangle$. Assume
 \begin{equation}\label{geometry}
  \Ric_M\ge0,\qquad \II\ge\kappa g_{\bd},\qquad \kappa>0 .
 \end{equation}
-Write $\lambda_1(\bd)$ for the first positive eigenvalue of $-\Delta_{\bd}$.
-The boundary is connected under \eqref{geometry}, as also follows from
-Reilly's formula applied to the harmonic extension of data constant on each
-boundary component. Let $\xi_1(M)$ be the first positive eigenvalue of
+Write $\lambda_1(\bd)$ for the first positive eigenvalue of
+$-\Delta_{\bd}$. The boundary is connected. Indeed, apply
+Reilly's formula \cite{Reilly} to the harmonic extension of data
+constant on each boundary component. The positive mean curvature
+forces the normal derivative to vanish, so the extension is constant.
+Let $\xi_1(M)$ be the first positive eigenvalue of
 \begin{equation}\label{biharmonic}
  \Delta^2 U=0\quad\text{in }M,\qquad
  \partial_\nu U=0,\quad \partial_\nu\Delta U+\xi U=0\quad\text{on }\bd .
-\end{equation}
-Its variational characterization \cite[(1.19)]{WX} is
-\begin{equation}\label{min}
- \xi_1(M)=
- \inf_{\substack{U\in H^2(M),\ \partial_\nu U=0\\
-          \int_{\bd}U=0,\ \int_{\bd}U^2>0}}
- \frac{\int_M(\Delta U)^2}{\int_{\bd}U^2}.
 \end{equation}
 
 Wang and Xia \cite[p.~13, conjecture (3.52)]{WX} proposed that
@@ -90,45 +91,74 @@ Wang and Xia \cite[p.~13, conjecture (3.52)]{WX} proposed that
  \xi_1(M)\ge \frac{n+2}{n-1}\,\kappa\lambda_1(\bd),
 \end{equation}
 with equality precisely on Euclidean balls of radius $1/\kappa$.
-Xiong \cite[Theorem~5]{X} proved the bound on rotationally symmetric warped
-balls for $n=2$ and $n\ge4$. Lv, Xiong and Zou \cite[Theorem~18 and
-Conjecture~21]{LXZ} settled the remaining warped case $n=3$.
-Z. He \cite{He} constructed a counterexample on $D^2\times\mathbb S^3$
-with a doubly warped metric of positive Ricci curvature. We obtain
-counterexamples diffeomorphic to balls in every dimension, including
-two. They occur in arbitrarily small regions of flat space and of
-each round sphere. We also estimate the optimal coefficient.
-For general manifolds Xia and Wang \cite[Theorem~1.3]{XW} proved the
-strict lower bound with coefficient $n/(n-1)$. See also
-\cite[Theorem~1.6 with $\beta=0$]{WX}.
+Xiong \cite[Theorem~5]{X} proved the bound on rotationally
+symmetric warped balls for $n=2$ and $n\ge4$. Lv, Xiong and Zou
+\cite[Theorem~18 and Conjecture~21]{LXZ} settled the remaining
+warped case $n=3$. He \cite[Theorem~1]{He} gave a counterexample
+in dimension five on $D^2\times\mathbb S^3$ with a doubly warped
+metric of positive Ricci curvature. His example gives an upper
+bound of $500/297$ for the optimal coefficient in that dimension.
+
+Xia and Wang \cite[Theorem~1.3]{XW} proved the strict inequality
+$\xi_1>n\kappa\lambda_1(\bd)/(n-1)$ for each manifold satisfying
+\eqref{geometry}.
+See also \cite[Theorem~1.6 with $\beta=0$]{WX}. Strictness on each
+manifold leaves open whether a degenerating sequence can approach
+this coefficient. We show that there is a uniform gap in each
+dimension and that its order is $n^{-2}$, even though the
+coefficient of the trace estimate in their proof is optimal.
+
+\subsection{Optimal coefficients}
 
 Put $m=n-1$. Define $C_n$ as the infimum of
-$\xi_1(M)/(\kappa\lambda_1(\bd))$ under \eqref{geometry}, and $C_n^{\rm E}$
-as the corresponding infimum over bounded strictly convex Euclidean
-domains with real analytic boundary.
+$\xi_1(M)/(\kappa\lambda_1(\bd))$ under \eqref{geometry}, and
+$C_n^{\rm E}$ as the corresponding infimum over bounded strictly
+convex Euclidean domains with real analytic boundary and positive
+principal curvatures. For a fixed domain one minimizes this quotient
+by taking $\kappa$ to be the least principal curvature.
+
 \begin{theorem}\label{theorem}
-For every $n\ge2$ we have
+There is an absolute constant $c_0>0$ such that for every $n\ge2$,
 \begin{equation}\label{main}
- \frac{m+1}{m}\ \le\ C_n\ \le\ C_n^{\rm E}\
- \le\ \frac{m+1}{m}\left(1+
+ \frac n m\left(1+\frac{c_0}{m^2}\right)
+ \le C_n\le C_n^{\rm E}\le
+ \frac n m\left(1+
  \frac{2m^2+16m+10}{(2m^2+4m+1)(12m^2+36m+20)}
- \right)
- \ <\ \frac{m+3}{m}.
+ \right)<\frac{n+2}{m}.
 \end{equation}
-In particular, both infima equal $n/(n-1)+O(n^{-2})$, with the upper
-bound in \eqref{main} exceeding $n/(n-1)$ by
-$1/(12n^2)+O(n^{-3})$ as $n\to\infty$.
+As $n\to\infty$, the upper bound improves to
+\begin{equation}\label{order:main}
+ C_n^{\rm E}\le\frac n{n-1}+\frac1{16n^2}+O(n^{-3}).
+\end{equation}
+In dimension two we have
+\begin{equation}\label{plane:main}
+ 2.0001\le C_2\le C_2^{\rm E}\le
+ \frac{11079-9\sqrt{1378081}}{26\pi^2}<2.002058 .
+\end{equation}
 \end{theorem}
 
-Proposition~\ref{asymptotic} improves the leading error coefficient to
-$1/16$, and Proposition~\ref{plane} gives $C_2^{\rm E}<2.002058$.
-Theorem~\ref{round} transfers the estimates to round spheres and
-identifies the limit of their local optimal coefficients.
-Corollary~\ref{localric} gives counterexamples in every open set
-with nonnegative Ricci curvature.
+In particular, \eqref{proposed} fails in every dimension on
+Euclidean domains diffeomorphic to balls. In dimension five,
+\eqref{main} gives $C_5^{\rm E}\le43875/34888$.
+Theorem~\ref{round} gives counterexamples in arbitrarily small
+balls of any round sphere, with the sectional curvature fixed.
+The local optimal coefficient there converges to $C_n^{\rm E}$
+as the radius decreases to zero. Corollary~\ref{localric} treats
+small smooth domains in general ambient manifolds.
+The exact infima in fixed dimension and the leading asymptotic
+coefficient remain open.
 
-The two inequalities in the general lower bound behave differently on
-our examples. For $U\in H^2(M)$ with $\partial_\nu U=0$,
+\subsection{The two estimates in the lower bound}
+
+The variational characterization of \eqref{biharmonic}
+\cite[(1.19)]{WX} is
+\begin{equation}\label{min}
+ \xi_1(M)=
+ \inf_{\substack{U\in H^2(M),\ \partial_\nu U=0\\
+          \int_{\bd}U=0,\ \int_{\bd}U^2>0}}
+ \frac{\int_M(\Delta U)^2}{\int_{\bd}U^2}.
+\end{equation}
+For $U\in H^2(M)$ with $\partial_\nu U=0$,
 Reilly's identity \cite{Reilly} gives
 \begin{align}
  \frac{n-1}{n}\int_M(\Delta U)^2
@@ -141,11 +171,11 @@ Consequently
  \int_M(\Delta U)^2\ge
  \frac{n}{n-1}\,\kappa\int_{\bd}|\nabla_{\bd}U|^2 .
 \end{equation}
-Applying the boundary Poincar\'e inequality to \eqref{trace} gives the lower
-bound in \eqref{main}. For a nonconstant boundary trace equality in
-\eqref{trace} is impossible. Indeed a pure-trace Hessian has zero mixed
-normal--tangential entries, whereas differentiating $\partial_\nu U=0$
-tangentially gives
+Applying the boundary Poincar\'e inequality now gives the coefficient
+$n/(n-1)$ for $\xi_1/(\kappa\lambda_1)$. Equality in \eqref{trace}
+is impossible for a nonconstant boundary trace. A pure-trace Hessian
+has zero mixed normal--tangential entries, whereas differentiating
+$\partial_\nu U=0$ tangentially gives
 $\Hess U(X,\nu)=-\II(X,\nabla_{\bd}U)$.
 For $H^2$ equality one may first use
 $\frac{n-1}{n}\nabla\Delta U=-\Ric(\nabla U,\cdot)$ in distributions
@@ -156,16 +186,42 @@ For each $n\ge2$, the largest universal coefficient in \eqref{trace}
 is $n/(n-1)$, even on real analytic strictly convex Euclidean domains.
 \end{theorem}
 
-The issue in \eqref{trace} can already be seen in a thin plane domain.
-An axial test $U(x,y)=u(x)$ has zero second derivative across the section
-and generally fails the Neumann condition along the two sides. A quadratic
-term in $y$ can enforce the boundary condition. Its size tends to zero
-with the thickness, while its second derivative contributes at leading
-order. We choose the width and $u$ so that this derivative agrees with the
-axial second derivative. The same construction works with round
-sections in higher dimensions. The remaining task for \eqref{main} is to
-bound the boundary spectral gap from below, including the effect of both
-ends of the domain.
+In a thin plane domain an axial test $U(x,y)=u(x)$ has zero
+second derivative across the section and generally fails the
+Neumann condition along the two sides. A quadratic term in $y$
+can enforce the boundary condition. Its size tends to zero with
+the thickness, while its second derivative contributes at leading
+order. We choose the width and $u$ so that this derivative agrees
+with the axial second derivative. With round sections the same
+construction works in every dimension. An independent lower bound
+for the boundary spectral gap, including both ends of the domain,
+then yields the upper bound in \eqref{main}. A fifth-degree
+test gives \eqref{order:main} in Proposition~\ref{asymptotic}.
+
+The opposite inequality in \eqref{main} requires information on
+how the two estimates interact across arbitrary manifolds.
+For a first eigenfunction $U$, a multiple $W$ of $-\Delta U$ is
+harmonic, with normal derivative proportional to $U$.
+If both estimates are nearly equalities, the traces of $U$ and
+$W$ are close up to a constant. In Section~\ref{sec:ricgap} we
+transfer this comparison into the interior by testing the
+divergence of the trace-free Hessian. The equations then force
+incompatible behavior of the two gradients. Section~\ref{ric:sharpsec}
+retains the first-order terms in this argument and proves the
+lower bound of order $n^{-2}$ in Theorem~\ref{ric:sharp}.
+The same comparison gives a Gaussian law for near minimizers in
+Corollary~\ref{ric:gauss}. Proposition~\ref{gap:quantitative}
+proves the explicit surface bound in \eqref{plane:main} by a
+separate argument using a holomorphic quadratic differential.
+
+The final two sections return to the geometry of the collapsing
+examples. For smooth Euclidean convex domains in fixed dimension,
+Theorem~\ref{gap:main} identifies the limiting axial and boundary
+profiles of near-extremizers of \eqref{trace} after John
+normalization and passage to a subsequence. It quantifies the
+resulting loss in the Poincar\'e inequality. Theorem~\ref{gap:profile}
+establishes a uniform gap in a related class of one-dimensional
+problems with variable section weights.
 
 \section{Thin convex domains and their boundary eigenvalues}
 
@@ -206,7 +262,7 @@ Restriction to tangent vectors and division by the gradient length
 give the claim.
 \end{proof}
 
-The proof of Theorem~\ref{theorem} needs a lower bound for
+The upper estimate in Theorem~\ref{theorem} needs a lower bound for
 $\lambda_1(\partial\Omega_{\eps,\delta})$. A test function on the
 boundary would give the opposite inequality. We use the following
 one-dimensional estimate, chosen to agree to first order in $1/m$
@@ -319,7 +375,8 @@ $\omega_m$ be the volume of the Euclidean unit $m$-ball.
 
 \begin{proposition}\label{recovery}
 Let $u$ be smooth and odd on $[-L,L]$, constant near each endpoint.
-For sufficiently small $\delta$ and $\eps$ there are smooth functions
+For sufficiently small $\delta$ and then sufficiently small $\eps$
+there are smooth functions
 $U=U_{\eps,\delta}$ on $\overline\Omega_{\eps,\delta}$, odd in $x$,
 with $\partial_\nu U=0$. With
 \[
@@ -327,7 +384,7 @@ with $\partial_\nu U=0$. With
  \mathcal L u=u''+m\frac{h'}h u',
 \]
 they satisfy the following limits, first as $\eps\downarrow0$ and
-then as $\delta\downarrow0$:
+then as $\delta\downarrow0$.
 \begin{align}
  \frac1{B_\eps}\int_{\partial\Omega_{\eps,\delta}}U^2
  &\longrightarrow \int_{-L}^L h^{m-1}u^2\dd t,\label{mass}\\
@@ -401,8 +458,8 @@ Then $u_j\to u$ in $C^1$ and
 is uniformly bounded, since $h$ vanishes at both ends.
 Thus all three right sides in \eqref{mass}--\eqref{bulk} converge to
 those for \eqref{cubic}. In what follows one may take a diagonal
-sequence by choosing $j$, then $\delta$, then $\eps$. At the last
-step we also impose
+sequence by choosing $j$, then $\delta$, then $\eps$. Require $\delta<1/j$ and that each of the three integral
+approximations have error at most $1/j$. At the last step also impose
 $\eps^2\lambda_1(\partial\Omega_{\eps,\delta})\ge\Lambda_m-1/j$
 using Proposition~\ref{boundary} and require $\eps<1/j$.
 
@@ -421,7 +478,7 @@ $\kappa_\eps\to1$ from Lemma~\ref{geometry-lemma}, therefore approaches
 $(m+1)/m$. Together with \eqref{trace} this proves sharpness.
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{theorem}]
+\begin{proof}[Proof of the upper bound in \eqref{main}]
 The functions in \eqref{test} have boundary mean zero by reflection.
 By \eqref{min}, \eqref{mass}, \eqref{bulk}, \eqref{quot} and the
 lower bound in Proposition~\ref{boundary},
@@ -453,20 +510,20 @@ the difference
 \]
 has strictly positive coefficients. The examples violate
 \eqref{proposed} for sufficiently large $j$ on the diagonal sequence.
-The lower bound follows from \eqref{trace} as above.
+Expanding the rational expression in \eqref{main} gives an excess
+of $1/(12n^2)+O(n^{-3})$ over $n/(n-1)$.
 \end{proof}
 
 \section{Refined bounds in high dimensions and in the plane}
 
-The cubic profile minimizes the loss in \eqref{trace}, but
+The cubic profile eliminates the limiting loss in \eqref{trace}, but
 $-(h^{m-1}u')'/h^{m-1}=t$ differs from a multiple of $u$.
 A small change in its derivative improves the combined quotient.
 
 \begin{proposition}\label{asymptotic}
 As $n\to\infty$,
 \[
- 0\le C_n-\frac n{n-1}\le C_n^{\rm E}-\frac n{n-1}
- \le \frac1{16n^2}+O(n^{-3}).
+ C_n^{\rm E}-\frac n{n-1}\le \frac1{16n^2}+O(n^{-3}).
 \]
 \end{proposition}
 
@@ -483,7 +540,9 @@ Writing $c=1/(m+1)$, we have
  =-\frac{m+1}{m}\,t\big(1-c\theta+(1+c)\theta w\big).
 \]
 For $j=m,m+1$ denote by $\E_j$ the average with respect to
-$t^2h^{j-1}\dd t$ on $(-L,L)$. The moment recurrence above gives
+$t^2h^{j-1}\dd t$ on $(-L,L)$, with $h=1-t^2/(2m)$ in both cases.
+In the variable $w$ this is the beta law with parameters $3/2,j$,
+so the moment recurrence gives
 \[
  \E_j w^k=\prod_{\ell=0}^{k-1}\frac{3+2\ell}{2j+3+2\ell}.
 \]
@@ -520,7 +579,7 @@ $1/16$. This proves the assertion since $m=n-1$.
 \begin{proposition}\label{plane}
 On plane domains the closure of the two boundary arcs gives
 \[
- 2\le C_2\le C_2^{\rm E}\le
+ C_2^{\rm E}\le
  \frac{11079-9\sqrt{1378081}}{26\pi^2}
  <\frac{336}{17\pi^2}<2.003 .
 \]
@@ -551,18 +610,18 @@ The infimum is the smaller generalized eigenvalue, since these directions
 are dense in the real projective line. Expanding the determinant gives
 $13z^2-11079z+213840=0$. Its smaller root yields the stated bound.
 The improvement over $\theta=0$ is strict since the quotient has
-nonzero derivative there.
+nonzero derivative there. The smaller root divided by $\pi^2$
+is less than $2.002058$, using $\pi>3.14159265$.
 \end{proof}
 
-\section{Local optimal constants on round spheres}
+\section{Local optimal constants on round spheres}\label{sec:round}
 
 Let $K>0$ and let $\mathbb S^n_K$ be the round sphere of sectional
 curvature $K$. For $0<r<\pi/(4\sqrt K)$ write $C_{n,K}(r)$ for the
 infimum of $\xi_1/(\kappa\lambda_1)$ over geodesically convex domains
 whose closures lie in a given open geodesic ball of radius $r$ in
 $\mathbb S^n_K$, with real analytic boundary and strictly positive
-principal curvatures. Here and below we take $\kappa$ to be the least
-principal curvature, which minimizes the quotient for a fixed domain.
+principal curvatures.
 
 \begin{theorem}\label{round}
 For every $K>0$ and every such $r$,
@@ -746,25 +805,1556 @@ normal, set
 Use $U$ outside the collar. The denominator tends smoothly to one and
 the numerator to zero. Thus $U_\ell\to U$ in $C^2$, its trace is unchanged
 and $\partial_{\nu_\ell}U_\ell=0$. Subtract its boundary mean if needed.
-All three forms converge. Smooth Neumann tests suffice in \eqref{min}:
-one can extend evenly in boundary normal coordinates, mollify with
+All three forms converge. Smooth Neumann tests suffice in \eqref{min}.
+Indeed, one can extend evenly in boundary normal coordinates, mollify with
 an even kernel and use a partition of unity constant in the normal
 direction near the boundary. The even extension lies in $H^2$ because
 the normal derivative has zero trace. Scaling back and taking infima
 as in Theorem~\ref{round} proves the claims.
 \end{proof}
 
+\section{A uniform gap in each fixed dimension}
+\label{sec:ricgap}
+
+\begin{theorem}\label{ric:gap}
+There is an absolute constant $c_*>0$ such that every manifold
+satisfying \eqref{geometry} has
+\[
+ \xi_1\ge \frac{n}{n-1}
+ \left(1+\frac{c_*}{(n-1)^8}\right)\kappa\,\lambda_1(\bd).
+\]
+\end{theorem}
+
+The two estimates usually applied to the first eigenfunction $U$
+are the Neumann trace inequality from Reilly's formula and the
+boundary Poincar\'e inequality. The former has sharp coefficient
+$n/(n-1)$. We show that the combined loss is bounded below in each
+fixed dimension. The next section gives its optimal order in $n$.
+
+We use a harmonic function $W$ proportional to $-\Delta U$.
+Near equality makes the boundary values of $U$ and $W$ close
+modulo constants. A localized identity for the trace-free Hessian
+transfers this information into the interior, where the gradients
+of $U$ and $W$ must then agree to leading order. But the two
+equations give different integrals against test functions. Their
+comparison, using the same transfer identity a second time,
+forces $W$ itself to be nearly constant where its gradient carries
+a fixed amount of energy. The localization avoids any uniform
+bound on the diameter or on the ratio of boundary area to volume.
+
+\subsection{Harmonic data and the two deficits}
+
+Scale the metric to make $\lambda_1(\bd)=1$. This preserves the
+quotient $\xi_1/(\kappa\lambda_1)$ by the scaling rules in
+Section~\ref{sec:round}. In this section and
+Section~\ref{ric:sharpsec} use
+\[
+ \int_i h=\frac1\kappa\int_M h\dd V,\qquad
+ \int_b h=\int_{\bd}h\dd A .
+\]
+Use $\|\cdot\|_i,\|\cdot\|_b$ for the two $L^2$ norms. Write
+$\nabla_b$ for the boundary gradient. All constants denoted by $C$
+are absolute, and may change from line to line.
+
+Let $U$ be a first eigenfunction, with trace $f$ of mean zero and
+$\|f\|_b=1$. Put
+\[
+ \beta=\frac{\xi_1}{\kappa},\qquad
+ W=-\frac{\Delta U}{\beta},\qquad
+ V=\nabla U,\quad Z=\nabla W,\quad X=\nabla_b f .
+\]
+The eigenvalue equations are
+\begin{equation}\label{ric:pde}
+ \Delta U=-\beta W,\qquad \partial_\nu U=0,\qquad
+ \Delta W=0,\qquad \partial_\nu W=\kappa f .
+\end{equation}
+Green's formula gives $\int_i V\cdot Z=1$, $\|W\|_i^2=1/\beta$
+and $\int_i(\Delta U)^2=\beta$. In particular, for every Lipschitz
+function $\phi$,
+\begin{equation}\label{ric:green}
+ \int_i V\cdot\nabla\phi=\beta\int_i W\phi,\qquad
+ \int_i Z\cdot\nabla\phi=\int_b f\phi.
+\end{equation}
+
+Define $E=\Hess U-(\Delta U/n)g$, $B=\II/\kappa-g_{\bd}$
+and $a=m\beta/n$. Reilly's identity and the boundary Poincar\'e
+inequality give $a\ge1$ and
+\begin{equation}\label{ric:def}
+ \varepsilon^2:=a-1
+ =\|X\|_b^2-1+\int_i\big(|E|^2+\Ric(V,V)\big)+\int_b B(X,X).
+\end{equation}
+Each term on the right is nonnegative. We may assume that
+$\varepsilon$ is smaller than a fixed absolute constant, since
+otherwise the theorem follows by decreasing $c_*$. Thus $\beta\le3$
+and the orthogonal decomposition of the Hessian gives
+$\|\nabla V\|_i^2=\|E\|_i^2+\beta/n\le\varepsilon^2+\beta/n$.
+
+For smooth mean-zero data $h$ take $L$ harmonic with
+$\partial_\nu L=\kappa h$ and boundary mean zero. Write $Th=L|_{\bd}$
+and $Y_h=\nabla_b Th$. The operator $T$ is self-adjoint by Green's
+formula. With $\mathcal H=\tr\II$, Reilly's identity for $L$ reads
+\begin{align}
+ &\int_i\left(|\Hess L|^2+\Ric(\nabla L,\nabla L)\right)
+ +\int_b\left(B(Y_h,Y_h)+\kappa\mathcal H h^2\right)
+ +\|\nabla_b(Th-h)\|_b^2
+ =\|\nabla_b h\|_b^2 .\label{ric:harm}
+\end{align}
+In the polarization at $U,L$ the term with $\Delta L$ vanishes.
+Thus
+\begin{align*}
+ \int_b X\cdot\nabla_b(h-Th)
+ &=\int_i\big(E:\Hess L+\Ric(V,\nabla L)\big)+\int_b B(X,Y_h).
+\end{align*}
+By \eqref{ric:def} and \eqref{ric:harm} the absolute value is at
+most $\varepsilon\|\nabla_b h\|_b$. Apply Cauchy--Schwarz also to the
+nonnegative form $\|\nabla_b u\|_b^2-\|u\|_b^2$ on mean-zero functions,
+with $u=f$ and $u=h-Th$. Self-adjointness gives
+\[
+ \left|\int_b(f-Tf)h\right|\le2\varepsilon\|\nabla_b h\|_b .
+\]
+Taking $h=f-Tf$ gives
+$\|f-Tf\|_b^2\le2\varepsilon\sqrt{1+\varepsilon^2}$.
+Since $f-Tf$ has mean zero, the same dual estimate holds for
+arbitrary $h\in H^1(\bd)$ by subtracting its mean and using density.
+
+Let $c$ be the boundary mean of $W$. By \eqref{ric:pde},
+$W|_{\bd}=Tf+c$. In particular
+\begin{equation}\label{ric:D}
+ D=U-W+c,\qquad \|D\|_b^2\le C\varepsilon .
+\end{equation}
+We need no estimate on $c$. Taking $h=f$ in the dual estimate
+shows that $\|Z\|_i^2=\int_b fTf=1+O(\varepsilon)$.
+Taking $h=f$ in the polarization and in \eqref{ric:harm},
+and using $\mathcal H\ge m\kappa$, gives
+\begin{equation}\label{ric:cross}
+ \int_b V\cdot Z\ge 1-C\varepsilon,\qquad
+ \int_b (|V|^2+|Z|^2)\le 6(1+\varepsilon^2),\qquad
+ \|\nabla Z\|_i\le C .
+\end{equation}
+Indeed $V=X$ on the boundary and $Z=Y_f+\kappa f\nu$.
+We have $\|Y_f\|_b\le2\|X\|_b$ and $m\kappa^2\le\|X\|_b^2$
+by \eqref{ric:harm}.
+
+\subsection{A localized transfer identity}
+
+For any smooth scalar $F$ the divergence of $F E(V,\cdot)$ gives
+\begin{equation}\label{ric:transfer}
+ \left|\int_b F |V|^2-a\int_i F V\cdot Z\right|
+ \le\varepsilon^2\|F\|_\infty+
+       \varepsilon\left(\int_i |V|^2|\nabla F|^2\right)^{1/2}.
+\end{equation}
+In fact $\Div E=-aZ^\flat+\Ric(V,\cdot)$,
+$E:\nabla V=|E|^2$, and $E(V,\nu)=-\II(X,X)$ on the boundary.
+These identities and \eqref{ric:def} prove \eqref{ric:transfer}.
+In particular no upper bound on $\|V\|_i$ is needed.
+
+Put
+\[
+ s=(|V|^2+|Z|^2)^{1/2},\quad
+ p=\frac{V\cdot Z}{s^2},\quad \tau=\frac1{40},\qquad
+ \rho=(p-\tau)_+,\quad G=\{p>\tau\}.
+\]
+Set $p=0$ when $s=0$. On $G$ both $|V|$ and $|Z|$ are at least
+$\tau s$. Consequently
+\[
+ \int_{G} s^2\frac{\dd V}{\kappa}\le C,\qquad
+ s|\nabla\rho|+|\nabla s|\le C K,\qquad K=|\nabla V|+|\nabla Z|.
+\]
+We have $\|K\|_i\le C$. In what follows products containing $\rho$
+are set to zero off $G$. All scalar multipliers $F$ in the rest of
+this section are bounded,
+are supported where $p\ge\tau$, and satisfy
+\[
+ s|\nabla F|\le C(K+s)\quad\text{on }G .
+\]
+Hence their error in \eqref{ric:transfer} is $O(\varepsilon)$.
+Here and below these rules at $s=0$ follow by first cutting off
+$s<r$ with a Lipschitz function equal to one on $s\ge2r$ and
+with derivative bounded by $2/r$. The added term in $s|\nabla F|$
+is bounded by $4K$ on $0<s<2r$. Its $L^2$ norm tends to zero for
+each manifold. Bounded convergence with the factors $|V|^2$ and
+$V\cdot Z$ then gives \eqref{ric:transfer}. We apply the same
+approximation in \eqref{ric:green} to tests bounded by $Cs$.
+The positive part in $\rho$ is allowed by the Lipschitz chain rule.
+
+By \eqref{ric:cross} the integral of $V\cdot Z$ on the boundary
+where $p\ge2\tau$ is at least $1/2$ for small $\varepsilon$.
+There $|V|^2\ge4\tau^2s^2$ and $\rho\ge\tau$. Applying
+\eqref{ric:transfer} with $F=\rho^2$ shows that for an absolute
+$d>0$,
+\begin{equation}\label{ric:mass}
+ \int_i \rho^2 V\cdot Z\ge d .
+\end{equation}
+Fix a sufficiently large absolute $L_0$ and let $\eta$ be a smooth
+function of $W/s$, equal to one for $|W|\le L_0s$, zero for
+$|W|\ge 2L_0s$ and between zero and one elsewhere. We take
+$|\eta'|\le2/L_0$ in its scalar argument. Then
+$s|\nabla\eta|\le C(K+s)$ on $G$. With $\chi=\rho^2\eta^2$,
+\begin{equation}\label{ric:mass2}
+ \int_i\chi V\cdot Z\ge d/2 .
+\end{equation}
+Indeed the discarded integral is bounded by $C\|W\|_i^2/L_0^2$.
+
+
+\subsection{Comparison of the two gradients}
+
+For a scalar function $r$ with $|\nabla r|\le2s$ put
+\[
+ B_r=\frac{r^2}{s^2+r^2},\qquad
+ J_r=\frac{r}{1+(r/s)^2}.
+\]
+On $G$ we have $s|\nabla B_r|\le C(K+s)$ and
+\[
+ |J_r|\le s\sqrt{B_r},\qquad
+ |\nabla J_r-\nabla r|\le C\sqrt{B_r}(K+s).
+\]
+Indeed the derivative of $J_r$ with respect to $r$ is
+$(1-(r/s)^2)/(1+(r/s)^2)^2$, differing from one by at most $3B_r$,
+and its derivative with respect to $s$ is bounded by $2\sqrt{B_r}$.
+For $\omega=\rho^2$ or $\omega=\chi$ this yields
+\begin{equation}\label{ric:chain}
+ |\nabla(\omega J_r)-\omega\nabla r|
+ \le C\sqrt{\omega B_r}\,(K+s)
+ \quad\text{on }G .
+\end{equation}
+We also have $|\nabla(\omega J_r)|\le C\rho(K+s)$ there.
+
+Apply \eqref{ric:transfer} with $F=\rho^2 B_D$. Since
+$|V|^2 B_D\le D^2$ and $V\cdot Z\ge\tau s^2$ on $G$,
+\eqref{ric:D} implies
+\begin{equation}\label{ric:Dsmall}
+ \int_i \rho^2 B_D s^2\le C\varepsilon .
+\end{equation}
+Take $\phi=\rho^2 J_D$ in the difference of the two identities
+\eqref{ric:green}. We get
+\[
+ \int_i (V-Z)\cdot\nabla\phi
+  =\beta\int_i W\phi-\int_b f\phi .
+\]
+The right hand side has absolute value at most $C\sqrt\varepsilon$
+by \eqref{ric:Dsmall} and $|\phi|\le|D|$ on the boundary.
+On the left we may replace $\nabla\phi$ by $\rho^2(V-Z)$ with
+the same error, by \eqref{ric:chain}, $|V-Z|\le2s$ and
+Cauchy--Schwarz on $G$. Thus
+\begin{equation}\label{ric:close}
+ \|\rho(V-Z)\|_i\le C\varepsilon^{1/4}.
+\end{equation}
+
+\subsection{The incompatibility of the two equations}
+
+We now use the equations once more. The coefficient $\beta$ in the
+first identity of \eqref{ric:green} is strictly larger than one.
+The difference between $\beta W$ and $f$ on the boundary is
+$(\beta-1)W+c-D$. Accordingly put
+\[
+ r=W+\frac{c}{\beta-1},\qquad \psi=\chi J_r .
+\]
+We have $\nabla r=Z$ whatever the size of the constant shift.
+It follows from \eqref{ric:green} and \eqref{ric:close} that
+\begin{equation}\label{ric:compare}
+ \left|\int_b f\psi-\beta\int_i W\psi\right|
+ \le C\varepsilon^{1/4},
+\end{equation}
+since $|\nabla\psi|\le C\rho(K+s)$ on $G$.
+
+The localization by $\eta$ allows us to transfer the last integral
+to the boundary. Take
+\[
+ F=\frac{W\psi}{|V|^2}\quad\text{on }G,\qquad F=0\quad\text{off }G .
+\]
+This multiplier satisfies $|F|\le C\rho^2$ and
+$s|\nabla F|\le C(K+s)$, since $|W|\le2L_0s$ on the support of
+$\psi$ and its derivative, and $|V|\ge\tau s$ on $G$.
+Equation \eqref{ric:transfer} gives
+\[
+ \int_b W\psi=a\int_i F V\cdot Z+O(\varepsilon)
+              =\int_i W\psi+O(\varepsilon^{1/4}).
+\]
+The second equality uses $a=1+\varepsilon^2$ and
+\eqref{ric:close} to replace $V\cdot Z$ by $|V|^2$. Combining
+with \eqref{ric:compare} and $\|\psi\|_b\le C$ yields
+\[
+ (\beta-1)\int_b\chi s^2 B_r
+ =\int_b(\beta W-f+D)\psi\le C\varepsilon^{1/4}.
+\]
+Here the integrand on the left is nonnegative. A last application
+of \eqref{ric:transfer}, with $F=\chi B_r$, gives
+\begin{equation}\label{ric:rsmall}
+ (\beta-1)\int_i\chi s^2 B_r\le C\varepsilon^{1/4}.
+\end{equation}
+
+The integral in \eqref{ric:rsmall} has a positive absolute lower
+bound. In fact, by \eqref{ric:chain} and \eqref{ric:green},
+\begin{align*}
+ \frac d2\le\int_i\chi V\cdot Z
+ &\le\left|\int_i V\cdot\nabla\psi\right|
+             +C\left(\int_i\chi s^2 B_r\right)^{1/2}\\
+ &\le\beta\|W\|_i\|\psi\|_i
+             +C\left(\int_i\chi s^2 B_r\right)^{1/2}
+ \le C\left(\int_i\chi s^2 B_r\right)^{1/2}.
+\end{align*}
+The first inequality is \eqref{ric:mass2}. Consequently
+$1/m\le\beta-1\le C\varepsilon^{1/4}$, or
+$\varepsilon^2\ge c_*/m^8$. By \eqref{ric:def} this proves
+Theorem~\ref{ric:gap} in the normalized metric. Rescaling restores
+the factor $\lambda_1(\bd)$.
+\hfill$\square$
+
+
+\section{The order of the gap in high dimension}\label{ric:sharpsec}
+
+\begin{theorem}\label{ric:sharp}
+Under the same hypotheses there is an absolute constant $c_0>0$ such
+that for every $n\ge2$,
+\[
+ \xi_1\ge\frac n{n-1}
+      \left(1+\frac{c_0}{(n-1)^2}\right)\kappa\,\lambda_1(\bd).
+\]
+\end{theorem}
+
+Together with Proposition~\ref{asymptotic}, this gives the sharp
+order $n^{-2}$ of the gap for both $C_n$ and $C_n^{\rm E}$. The preceding argument loses powers when comparing
+$V$ and $Z$ in norm. We compare two estimates of a weighted integral of
+$|V-Z|^2$, retaining the first-order terms in both equations.
+A limiting Gaussian identity for $f/|V|$ on the boundary guides
+the choice of a weight whose negative part is $O(q^2)$,
+where $q$ is the small parameter below.
+
+Suppose the theorem fails. By Theorem~\ref{ric:gap} there must be a
+sequence of dimensions tending to infinity with
+\[
+ q=\frac\beta n\longrightarrow0,\qquad
+ \varepsilon=o(q),\qquad a=1+o(q^2),\qquad \beta-a=q.
+\]
+We use all the preceding normalizations and suppress the sequence
+index. Replacing $U$ by $-U$ if necessary, assume that the boundary
+mean $c$ of $W$ is nonnegative. Set
+\[
+ x=|V|,\qquad e=V/x\quad(x>0).
+\]
+At zeros of $x$ set $e=0$. The scalar function $x$ satisfies almost
+everywhere
+\begin{equation}\label{ric:speed}
+ \nabla x=-q W e+E(e,\cdot)^\sharp,\qquad \|\nabla x\|_i=O(q).
+\end{equation}
+The first identity follows by differentiating the norm, with
+$\nabla x=0$ almost everywhere on the zero set. In particular
+$\|\nabla x\|_i\le q/\sqrt\beta+\varepsilon$, whereas
+$\|\nabla V\|_i$ has order $\sqrt q$.
+
+\subsection{Concentration of harmonic energy}
+
+We first show that for arbitrary measurable sets $A$ varying along
+the sequence,
+\begin{equation}\label{ric:ac}
+ \int_{i,A} x^2=o(1)\quad\Longrightarrow\quad
+ \int_{i,A}|Z|^2=o(1).
+\end{equation}
+Here a second subscript restricts the integral to the indicated set.
+We need these estimates because we have no uniform bound on the
+interior integral of $x^2$. The harmonic energy, whose total mass
+tends to one, will serve as a finite measure for the comparison.
+In addition we will use
+\begin{equation}\label{ric:tail}
+ \lim_{R\to\infty}\limsup\int_{i,\{|W|>Rx\}} |W|\,|Z|=0 .
+\end{equation}
+
+To prove these statements fix any small $\delta>0$ and take a smooth
+cutoff $\zeta(p)$, equal to zero for $p\le\delta$, one for
+$p\ge2\delta$, and between zero and one. The proof of
+\eqref{ric:close} applies with $\tau$ replaced by $\delta/2$,
+with constants depending on $\delta$. Thus
+$\int_{i,\{p>\delta\}}|V-Z|^2=o(1)$.
+Use \eqref{ric:transfer} with $F=\zeta |V-Z|^2/s^2$.
+The same derivative estimates as before apply and show
+$\int_b\zeta |V-Z|^2=o(1)$, since $|V|\ge\delta s$ on the
+support. By \eqref{ric:cross},
+\[
+ \int_b\zeta x^2=\int_b\zeta V\cdot Z+o(1)
+    \ge 1-C\delta-o(1).
+\]
+Now \eqref{ric:transfer} with $F=\zeta$ yields
+$\int_i\zeta |Z|^2\ge1-C\delta-o(1)$.
+Since $\int_i |Z|^2=\int_b fTf=1+o(1)$, we conclude
+\[
+ \int_{i,A}|Z|^2\le C\delta+o_\delta(1)+2\int_{i,A} x^2.
+\]
+The subscript means that $\delta$ is fixed in taking the limit.
+Letting $\delta\downarrow0$ gives \eqref{ric:ac}. The same
+estimate, with $\int_{i,A}x^2\le R^{-2}\|W\|_i^2$ for
+$A=\{|W|>Rx\}$, gives \eqref{ric:tail} by Cauchy--Schwarz.
+
+\subsection{A smooth approximation of the gradient norm}
+
+We need to compare functions of $x$ in the two equations. At the
+boundary, estimates for the second tangential derivatives of $f$
+are unavailable. We use a Neumann approximation $S$ to $x$, defined
+by
+\[
+  S-\ell^2\Delta S=x,\qquad\partial_\nu S=0,\qquad
+  \ell=\sqrt q .
+\]
+The strong maximum principle and the boundary point lemma give
+$S>0$ on the closure, since $x$ is nonnegative and nonzero. The variational characterization of the resolvent and
+Reilly's identity give
+\begin{align}
+ &\|S-x\|_i\le\ell\|\nabla x\|_i=o(q),\qquad
+ \|\nabla S\|_i\le\|\nabla x\|_i=O(q),\qquad
+ \|\Delta S\|_i=O(\sqrt q),\nonumber\\
+ &\int_i\big(|\Hess S|^2+\Ric(\nabla S,\nabla S)\big)
+   +\int_b\big(|\nabla_b S|^2+B(\nabla_b S,\nabla_b S)\big)
+ \le \|\Delta S\|_i^2 .\label{ric:resolvent}
+\end{align}
+Indeed one compares with $x$ in
+$\|S-x\|_i^2+\ell^2\|\nabla S\|_i^2$.
+The Lipschitz right side gives $C^{2,\alpha}$ regularity for
+$0<\alpha<1$, which suffices here.
+
+Two consequences are
+\begin{equation}\label{ric:resbd}
+ \int_b x^2\min\{1,|S-x|/x\}=o(q),\qquad
+ \int_{b,\{x\le S/2\}}\min(f^2,S^2)=O(q).
+\end{equation}
+For the first, use \eqref{ric:transfer} with the minimum as $F$.
+Then $|F V|\le|S-x|$ and
+$x|\nabla F|\le 2|\nabla x|+|\nabla S|$. For the second choose a
+smooth nonnegative cutoff $\omega$ equal to one on $[0,1/2]$ and
+zero on $[3/4,\infty)$, and put $h(z)=z/\sqrt{1+z^2}$.
+Use $\phi=\omega(x/S)S h(U/S)$ in the second identity of
+\eqref{ric:green}. On its support $x\le 3|S-x|$ and
+\[
+ |\nabla\phi|\le C(x+|\nabla S|+|\nabla x|).
+\]
+Thus $\int_b f\phi=O(q)$, while the integrand is nonnegative and
+at least $2^{-1/2}\min(f^2,S^2)$ where $x\le S/2$.
+
+For $x>0$ put
+\[
+ t=(U+c)/x,\qquad k=c/x,\qquad w=W/x.
+\]
+In particular $t-w=D/x$, and on the boundary $t-k=f/x$.
+For $S$ in place of $x$ write $t_S=(U+c)/S,\ k_S=c/S$.
+For smooth functions $L$ of two variables put
+\[
+ L^\circ(z,k)=L(z,k)-zL_z(z,k)-kL_k(z,k).
+\]
+We will use functions supported in $0\le k\le K_0$ on the
+half-plane $k\ge0$, constant in $z$ for $z$ sufficiently large
+positive and sufficiently large negative. The two constants may
+differ and may depend on $k$. We require smoothness up to $k=0$.
+All estimates for these functions are uniform for fixed supports
+in $k$ and of $L_z$, and fixed bounds on derivatives through order
+three and on the functions themselves. Expressions of the form
+$xL$ or $x^2L$ are extended by zero at $x=0$. The bounded
+derivatives of these homogeneous compositions away from $x=0$
+justify the Lipschitz chain rule for $xL$, including zero almost
+everywhere on the zero set. In applications of \eqref{ric:transfer}
+with a bounded multiplier depending on ratios, one cuts off $x<r$
+first, exactly as for $s$.
+
+We record the following consequence of \eqref{ric:resbd}. If $F$
+is smooth with compact support in $(z,k)$ on the half-plane and
+$F(k,k)=0$, then
+\begin{equation}\label{ric:signed}
+ \int_b D x F(t,k)=o(q).
+\end{equation}
+Indeed, the two functions $xF(t,k)$ and $SF(t_S,k_S)$ differ in
+squared boundary norm by $O(q)$. On $x>S/2$ their pointwise
+difference is bounded by $C|S-x|$ by the derivative $F^\circ$,
+so the first estimate in \eqref{ric:resbd} suffices. On $x\le S/2$
+use $|xF|\le Cx$ and
+$|SF(t_S,k_S)|\le C\min(|f|,S)$.
+Since $\|D\|_b^2=O(\varepsilon)=o(q)$, the replacement costs $o(q)$.
+The boundary gradient of $SF(t_S,k_S)$ is bounded in $L^2$ by
+$C(\|X\|_b+\|\nabla_b S\|_b)$. Its pairing with $D=f-Tf$ on the
+boundary is $O(\varepsilon)$ by the estimate preceding
+\eqref{ric:D}, after subtracting its mean. This proves
+\eqref{ric:signed}.
+
+
+\subsection{A first-order identity for the boundary distribution}
+
+We claim that
+\begin{equation}\label{ric:stein}
+ a\int_b f x L(t,k)=
+ \int_b x^2\big(L_z(t,k)-q w L^\circ(t,k)\big)+o(q).
+\end{equation}
+The factor $x^2 w$ is understood as $xW$, including at $x=0$.
+The term of order $q$ in this identity is essential. Direct use of
+\eqref{ric:transfer} with $F=L_z(t,k)$ would require an estimate for
+$x|\nabla F|$ in the interior. Differentiating $U/x$ produces a term
+of size $x$ in this expression. The regularization lets us compare
+the two integrals using only the bounded energy of $Z$.
+
+We first prove a comparison for the regularization $S$.
+For a Lipschitz vector field $Y$ tangent at the boundary, integrating
+$\Div E=-a Z^\flat+\Ric(V,\cdot)$ against $Y$ gives
+\begin{align}
+ \left|\int_b X\cdot Y-a\int_i Z\cdot Y\right|
+ &\le\varepsilon\left(\int_i\big(|\nabla Y|^2+\Ric(Y,Y)\big)
+                              +\int_b B(Y,Y)\right)^{1/2}.
+ \label{ric:field}
+\end{align}
+Here $E(\nu,Y)=-\II(X,Y)$ on the boundary. We will deduce
+\begin{equation}\label{ric:mixed}
+ \int_b L^\circ(t_S,k_S) X\cdot\nabla_b S
+   =a\int_i L^\circ(t_S,k_S) Z\cdot\nabla S+o(q).
+\end{equation}
+The issue in applying \eqref{ric:field} directly is the derivative
+of the multiplier when $S$ is small. Take
+\[
+ Y=\alpha(x/S)\,\theta\big(|\nabla S|/(N S)\big)
+       L^\circ(t_S,k_S)\nabla S,\qquad N=q^{-1/4},
+\]
+with smooth cutoffs valued in $[0,1]$. Take $\alpha=1$ on
+$[1/2,2]$, supported in $[1/4,4]$, and $\theta=1$ on $[0,1]$,
+supported in $[0,2]$ on the positive half-line.
+On this support $x\le4S$ and $|\nabla S|\le 2NS$.
+The product rule gives
+\[
+ |\nabla Y|\le C\big(|\Hess S|+(1+N)(|\nabla S|+|\nabla x|)\big).
+\]
+For example, the derivative of $L^\circ(t_S,k_S)$ is bounded
+by $C(x+|\nabla S|)/S$, and the derivative of the second cutoff,
+multiplied by $|\nabla S|$, is bounded by
+$C(|\Hess S|+N|\nabla S|)$. By \eqref{ric:resolvent} the error
+in \eqref{ric:field} is $o(q)$.
+
+On the boundary, where the first cutoff differs from one,
+$\int_b x^2$ restricted to this set is $o(q)$ by
+\eqref{ric:resbd}. Where the first cutoff is nonzero and
+$|\nabla S|\ge NS$, we have $x^2\le16|\nabla_b S|^2/N^2$.
+Both omissions cost $o(q)$ by Cauchy--Schwarz and
+$\|\nabla_b S\|_b=O(\sqrt q)$. In the interior the omitted sets
+have integral of $x^2$ tending to zero, since there
+$x\le 2|S-x|$ or $x\le4|\nabla S|/N$. By \eqref{ric:ac} their
+integral of $|Z|^2$ tends to zero. Since $\|\nabla S\|_i=O(q)$,
+the cost here is also $o(q)$. This proves \eqref{ric:mixed}.
+
+Apply the boundary Poincar\'e deficit in \eqref{ric:def} by
+polarization against $S L(t_S,k_S)$. Its boundary gradient has
+bounded norm. On the other hand the second identity of
+\eqref{ric:green} applies to the same function. The two expressions
+for the pairing with $f$ are
+\begin{align*}
+ \int_b f S L(t_S,k_S)
+ &=\int_b\big(x^2 L_z(t_S,k_S)
+             +L^\circ(t_S,k_S)X\cdot\nabla_b S\big)+O(\varepsilon)\\
+ &=\int_i\big(L_z(t_S,k_S)V\cdot Z
+             +L^\circ(t_S,k_S) Z\cdot\nabla S\big).
+\end{align*}
+The terms with $\nabla S$ cancel up to $o(q)$ by
+\eqref{ric:mixed} and $a=1+o(q^2)$. To replace the arguments of
+$L_z$, use
+\[
+ |L_z(t_S,k_S)-L_z(t,k)|\le C\min(1,|S-x|/x).
+\]
+This costs $o(q)$ in the boundary integral by \eqref{ric:resbd},
+and at most $C\|S-x\|_i\|Z\|_i=o(q)$ in the interior.
+It follows that
+\begin{equation}\label{ric:derivative}
+ a\int_i L_z(t,k)V\cdot Z=\int_b x^2 L_z(t,k)+o(q).
+\end{equation}
+Indeed the interior integral is bounded by this comparison before
+inserting the factor $a$.
+
+For the terms already multiplied by $q$, we use the simpler limit
+\begin{equation}\label{ric:orderzero}
+ a\int_i w P V\cdot Z=\int_b x^2 w P+o(1),
+\end{equation}
+where $P=L^\circ(t,k)$ or $P=L^\circ(w,k)$. First truncate in
+$|w|$ by a smooth cutoff equal to one up to $R$ and zero beyond
+$2R$. In the interior the discarded integral tends to zero in the
+iterated limit by \eqref{ric:tail}. On the boundary,
+$\int_{b,\{k\le K_0,\,x>0\}}W^2\le C$ since $W=f+c-D$ there and
+$c\le K_0 x$. Thus the discarded integral is $O(1/R)$.
+
+For $P=L^\circ(w,k)$ the truncated multiplier $F=wP$ times the
+cutoff satisfies $x|\nabla F|\le C_R(|Z|+|\nabla x|)$ and
+\eqref{ric:transfer} applies. For $P=L^\circ(t,k)$ we can replace
+$t$ by $w$ with error $o(1)$ for fixed $R$. On the boundary
+this follows from $\|D\|_b=o(1)$. In the interior
+$|w V\cdot Z|\le |W|\,|Z|$, so by \eqref{ric:ac} and the cone
+estimate preceding it, the contribution where $p\le\delta$
+is at most $C\sqrt\delta+o_\delta(1)$. On $p>\delta$ use
+\eqref{ric:Dsmall} with $\tau=\delta/2$. There $x\ge\delta s$
+and
+\[
+ |L^\circ(t,k)-L^\circ(w,k)|
+ \le C\min(1,|D|/x)\le C_\delta\sqrt{B_D}.
+\]
+Cauchy--Schwarz and $\int_{i,\{p>\delta\}}s^2\le C_\delta$ give
+the replacement, first taking the sequence limit and then
+$\delta\downarrow0$. This proves \eqref{ric:orderzero}.
+At $x=0$ the product $w V\cdot Z$ is interpreted as $W e\cdot Z=0$.
+
+Finally, by \eqref{ric:green} with $x L(t,k)$ and \eqref{ric:speed},
+\[
+ \int_b f x L(t,k)
+ =\int_i L_z(t,k)V\cdot Z
+       -q\int_i w L^\circ(t,k)V\cdot Z+O(\varepsilon).
+\]
+Equations \eqref{ric:derivative} and \eqref{ric:orderzero}
+give \eqref{ric:stein}.
+
+
+\subsection{A Gaussian marginal and a nonnegative square}
+
+Let $\nu_j$ be the image of $x^2\dd A$ under the boundary map
+$(u,k)=(f/x,c/x)$. The set $x=0$ has zero mass for this measure.
+The total masses tend to one. A subsequence converges vaguely to a
+nonzero finite measure $\nu_*$ on $\R\times[0,\infty)$.
+To see that some mass remains, use \eqref{ric:mass2} and
+\eqref{ric:transfer} with $F=\chi$. They give a fixed positive lower
+bound for the $x^2\dd A$ mass where $x\ge\tau s$ and
+$|W|\le2L_0 s$. Since $\int_b f^2=1$ and $\int_b D^2=o(1)$,
+a fixed positive mass there satisfies $|f|\le C x$ and
+$|D|\le x$ for a sufficiently large fixed $C$. On this set $u$
+and $k$ are bounded, because $c=W-f+D$ on the boundary.
+
+Apply \eqref{ric:stein} with $L(z,k)=l(z-k,k)$ for a smooth
+compactly supported $l$. The term multiplied by $q$ tends to zero
+by the boundary estimate in the proof of \eqref{ric:orderzero}.
+It follows that
+\[
+ \int (l_u-u l)\dd\nu_*=0 .
+\]
+Thus $\nu_*$ is the product of the standard Gaussian measure in
+$u$ with a nonzero finite measure $\gamma$ in $k$. Indeed the
+distributional derivative in $u$ of $e^{u^2/2}\nu_*$ vanishes,
+as is seen by testing against $l=e^{u^2/2}\widetilde l$.
+Testing with products of functions of $u$ and $k$ gives the
+assertion, including possible mass on $k=0$.
+
+We now choose two test functions together. We want the two Green
+identities to produce the same weight on $|V|^2$ and $|Z|^2$.
+The first test determines this weight through $\Delta U$ and
+$\nabla x$. Taking a primitive in the second test gives precisely
+the same weight through $\nabla W$.
+
+Choose a smooth real function $\sigma(k)$ supported in $[0,K_0]$
+on the half-line, with $\int\sigma^2\dd\gamma>0$, and a nonzero
+smooth real function $\varphi$ supported in $(K_0+1,K_0+2)$.
+Set
+\begin{align}
+ H(z,k)&=-\varphi(z)^2\sigma(k)^2,\nonumber\\
+ P(z,k)&=-\beta z H(z,k)-q z H^\circ(z,k),\qquad
+ J(z,k)=\int_{-\infty}^z P(y,k)\dd y .
+ \label{ric:choice}
+\end{align}
+These choices make $P$ nonnegative up to an error of order $q^2$.
+Indeed $|H^\circ|\le C\sqrt{-H}$ on the support and $z\ge1$, so
+$P\ge-Cq^2$ by completing a square. Moreover
+\begin{equation}\label{ric:positive}
+ \liminf \int_b x^2(-H(w,k))>0.
+\end{equation}
+Replacing $w$ by $t$ here costs $o(1)$ by \eqref{ric:D}, and
+$t=u+k$ on the boundary. The integral of
+$\varphi(u+k)^2\sigma(k)^2$ against $\nu_*$ is strictly positive
+because the Gaussian has positive density throughout $\R$.
+
+We will apply \eqref{ric:stein} with $L=H+J$ at $w$ in place of
+$t$. The replacement costs $o(q)$, so that
+\begin{equation}\label{ric:changed}
+ a\int_b f x L(w,k)
+ =\int_b x^2\big(L_z(w,k)-q w L^\circ(w,k)\big)+o(q).
+\end{equation}
+Here are the details. For the term $x^2 L_z$ the linear Taylor
+term integrates to $o(q)$ by \eqref{ric:signed} with $F=L_{zz}$.
+The remainder has integral $O(\|D\|_b^2)=o(q)$. For the term
+$f x L$, use \eqref{ric:signed} with
+$F(z,k)=(z-k)L_z(z,k)$. Both choices of $F$ vanish at $z=k$
+by the support of $\varphi$. The remainder again has integral
+$O(\|D\|_b^2)$. In fact
+\[
+ |t-k|\,|L(w,k)-L(t,k)-(w-t)L_z(t,k)|\le C|w-t|^2.
+\]
+For $|w-t|\le1$ this follows from Taylor's formula and the compact
+support of $L_z$. For $|w-t|>1$ use boundedness of $L$ and
+$(t-k)L_z(t,k)$. Whenever $L(w,k)\ne L(t,k)$ the segment
+between $t$ and $w$ meets the support of $L_z$, whence
+$|t-k|\le C+|w-t|$.
+For the term already multiplied by $q$ it suffices to use
+Cauchy--Schwarz with $\|D\|_b=o(1)$ and the bound for $W$
+where $k\le K_0$. This proves \eqref{ric:changed}.
+
+Consider
+\[
+ I=\int_i P(w,k)|V-Z|^2 .
+\]
+In this integral set $P(w,k)=0$ where $x=0$.
+On the support of $P$ one has $x\le |W|$. Thus $I\ge-Cq^2$
+by the bounds for $\|W\|_i,\|Z\|_i$. We compute it independently
+by \eqref{ric:green}. For every $L$ used here,
+\[
+ \nabla\big(xL(w,k)\big)=L_z(w,k) Z+L^\circ(w,k)\nabla x .
+\]
+We take the displayed right side to be zero on $x=0$.
+Use $xH(w,k)$ in the equation for $V$ and $xJ(w,k)$ in that
+for $Z$. Suppressing the arguments $(w,k)$ and using
+\eqref{ric:speed}, we obtain
+\begin{align*}
+ \int_i P x^2&=-\int_i H_z V\cdot Z+O(\varepsilon),\\
+ \int_i P |Z|^2&=\int_b f x J+
+                        q\int_i w J^\circ V\cdot Z+O(\varepsilon).
+\end{align*}
+For the first error bound, $H^\circ$ is supported where
+$x\le |W|$, so $E$ is paired with a vector of bounded interior
+$L^2$ norm. The second error is at most $C\|E\|_i\|Z\|_i$.
+Both $H_z$ and $P$ have compact support in the two arguments,
+and hence $x|\nabla F|\le C(|Z|+|\nabla x|)$ for either multiplier.
+Applying \eqref{ric:transfer} to them, and \eqref{ric:orderzero}
+to $J^\circ$, gives
+\begin{align*}
+ aI&=a\int_b f x J+
+       \int_b x^2\big(-H_z-2P+q w J^\circ\big)+o(q)\\
+   &=-a\int_b f x H+
+       \int_b x^2\big(-P-q w H^\circ\big)+o(q)\\
+   &=\int_b xH(\beta W-a f)+o(q).
+\end{align*}
+The second equality is \eqref{ric:changed} with $J_z=P$.
+The last uses the definition of $P$. Since $\beta-a=q$ and
+$f=W-c+D$ on the boundary, we conclude that
+\[
+ aI=\int_b x^2 H(w,k)(q w+a k)+o(q).
+\]
+Indeed $\int_b xH(w,k)D=o(q)$ by replacing $w$ by $t$ with
+error $O(\|D\|_b^2)$ and using \eqref{ric:signed}.
+On the support of $H$ we have $w\ge1$, $k\ge0$, and $H\le0$.
+Equation \eqref{ric:positive} therefore gives
+$\limsup aI/q<0$, contradicting $I\ge-Cq^2$.
+This proves Theorem~\ref{ric:sharp}, and hence the lower bound in
+\eqref{main}.
+\hfill$\square$
+
+
+\subsection{A Gaussian law for near minimizers}
+
+The leading-order identities hold for a wider class of sequences.
+Here we require only that the excess over $n/(n-1)$ tend to zero
+at any rate. The Euclidean examples in Proposition~\ref{asymptotic}
+give such sequences by taking a sufficiently thin domain in each
+dimension.
+
+\begin{corollary}\label{ric:gauss}
+Let the dimension tend to infinity and assume
+$\xi_1/(\kappa\lambda_1(\bd))-n/(n-1)\to0$.
+Use the normalizations of \eqref{ric:pde}, in particular
+$\lambda_1(\bd)=1$ and $\|f\|_b=1$. For each first eigenfunction
+there are numbers $b_j>0$ such that under the boundary probability
+measures $x^2\dd A/\|x\|_b^2$, with $x=|\nabla_b f|$,
+\[
+ \left(\frac f{b_j},\frac x{b_j},\frac c{b_j}\right)
+ \ \Longrightarrow\ (G,1,0),\qquad G\sim N(0,1).
+\]
+Under $f^2\dd A$, the variable $f/b_j$ converges in distribution
+to the law with density $z^2e^{-z^2/2}/\sqrt{2\pi}$.
+In the interior $W/|V|$ converges to the standard Gaussian under
+$|Z|^2\dd V/(\kappa\|Z\|_i^2)$, with the ratio set to zero at
+$V=0$.
+\end{corollary}
+
+\begin{proof}
+We may choose the sign as before, since the limiting laws are
+symmetric. Here $\varepsilon\to0$ and $q\to0$. The cone estimates
+leading to \eqref{ric:ac} hold without change. For clarity, there
+is a direct proof of the leading-order boundary identity in this
+case. Put $r=q+\varepsilon$, so that $\|\nabla x\|_i=O(r)$, and
+take $\ell=\sqrt r$ in the Neumann approximation. Then
+$\|S-x\|_i=O(r^{3/2})$, $\|\nabla S\|_i=O(r)$ and
+$\|\nabla_b S\|_b=O(\sqrt r)$. The first integral of
+\eqref{ric:resbd} is $o(1)$ by \eqref{ric:transfer}. Apply
+\eqref{ric:green} and the boundary Poincar\'e deficit to
+$S L(t_S,k_S)$ as before. All terms containing derivatives of
+$S$ are now $o(1)$ by Cauchy--Schwarz alone. The comparison
+of the two arguments of $L_z$ gives
+\[
+ \int_i L_z(t,k) V\cdot Z=\int_b x^2 L_z(t,k)+o(1).
+\]
+Use \eqref{ric:green} again with $x L(t,k)$, discarding the
+term with $\nabla x$ at cost $O(r)$. This gives the Gaussian
+identity above for every vague subsequential limit of $\nu_j$.
+
+We verify tightness and identify the shift. As before, for any
+fixed small $\delta>0$ the cutoff $\zeta(p)$ discards at most
+$C\delta+o_\delta(1)$ mass both for $x^2\dd A$ and for
+$|Z|^2\dd V/\kappa$. For every smooth compactly supported $h$,
+\eqref{ric:transfer} with $F=\zeta h(w)$ and the comparison
+of $V,Z$ on $\{p>\delta\}$ give
+\begin{equation}\label{ric:lawtransfer}
+ \int_b \zeta h(w)x^2
+   =\int_i\zeta h(w)|Z|^2+o_\delta(1)
+   =\int_i\zeta h(w)x^2+o_\delta(1).
+\end{equation}
+The same proof holds for $h$ constant outside a compact set.
+Taking $0\le h\le1$ zero for $|w|\le R$ and one for
+$|w|\ge2R$, the last integral is at most $\|W\|_i^2/R^2$.
+Thus $w$ is tight for both measures. Also $u=f/x$ is tight
+on the boundary by $\|f\|_b=1$ and $D/x\to0$ in boundary
+probability by \eqref{ric:D}. Since $k=w-u+D/x$ there, every
+subsequential limit of $\nu_j$ has full mass and is the product
+of a standard Gaussian and a probability measure $\gamma$.
+
+In \eqref{ric:lawtransfer} take $0\le h(z)\le z^2$ smooth
+and compactly supported. The last integral is at most
+$\|W\|_i^2\to1$. Let $\delta\downarrow0$ after passage to a
+subsequence and then approximate $z^2$ from below. Since
+$w=u+k-D/x$ on the boundary, we obtain
+\[
+  1+\int k^2\dd\gamma(k)
+  =\int\!\!\int (u+k)^2\frac{e^{-u^2/2}}{\sqrt{2\pi}}
+            \dd u\dd\gamma(k)\le1.
+\]
+Thus $\gamma$ is the unit mass at zero. This proves the claimed
+interior law by \eqref{ric:lawtransfer} as well.
+
+Finally take $b_j$ to be the boundary mean of $S$. The boundary
+Poincar\'e inequality gives $\|S-b_j\|_b^2=O(r)$.
+Together with the first integral of \eqref{ric:resbd} tending
+to zero, this gives $b_j/x\to1$ in probability for the
+gradient-weighted boundary measure. This proves the joint limit.
+The second moments of $u$ against $\nu_j$ are at most one and
+the limiting second moment is one. Hence $u^2$ is uniformly
+integrable and $\int_{b,\{x=0\}} f^2\to0$. Weighting the joint
+limit by $u^2$ proves the assertion for $f^2\dd A$.
+\end{proof}
+
+\section{An explicit lower bound on surfaces}\label{sec:surface}
+
+Theorem~\ref{ric:sharp} gives the order of the gap in high
+dimension. We now obtain an explicit constant in dimension two.
+The argument uses two consequences of a small deficit. The first
+comes from a Taylor expansion along the inward normals. The second
+uses the boundary flux of a holomorphic quadratic differential.
+They impose opposite bounds on the normalized curvature.
+
+\begin{proposition}\label{gap:quantitative}
+For every compact connected surface with boundary under \eqref{geometry},
+\[
+  \xi_1(M)\ge 2.0001\,\kappa\lambda_1(\partial M).
+\]
+Consequently
+\[
+  2.0001\le C_2\le C_2^{\rm E}\le
+  \frac{11079-9\sqrt{1378081}}{26\pi^2}<2.002058 .
+\]
+\end{proposition}
+
+\begin{proof}
+Write $k$ for the geodesic curvature of the boundary with the
+convention in \eqref{geometry}. Gauss--Bonnet gives positive Euler
+characteristic, so the surface is a disk. Normalize its boundary
+length to $2\pi$, equivalently $\lambda_1(\bd)=1$. Then
+$2\pi\kappa\le\int_{\bd}k\dd s\le2\pi$. Let $s$ be positively
+oriented arclength, with unit tangent $\tau$ such that
+$(\nu,\tau)$ is positively oriented.
+
+In the rest of this proof use the measures $\dd A/\pi$ on $M$
+and $\dd s/\pi$ on $\bd$, in place of the measures in
+Section~\ref{sec:ricgap}. Unmarked norms and pairings are on the
+boundary. Set $\eps=1/\sqrt{20000}$. Suppose a first
+eigenfunction $U$ with mean-zero trace $f$ satisfies
+\[
+  \|f\|_2=1,\qquad \|\Delta U\|_{2,M}^2\le 2\kappa(1+\eps^2).
+\]
+Write $g=\cos s$, $h=\sin s$. Rotate the origin of arclength so that
+$f=cg+r$, where $c\ge0$ and $r$ has only modes of order at least two.
+
+\medskip
+\noindent\textit{Control of the harmonic trace.}
+Let $\mathcal D$ be the positive semidefinite bilinear form with
+diagonal
+\[
+ \mathcal D(V,V)=\int_M\big(|(\Hess V)^\circ|^2+
+ \Ric(\nabla V,\nabla V)\big)
+ +\int_{\partial M}(k-\kappa)|\partial_s V|^2 .
+\]
+By \eqref{reilly} and the Fourier expansion,
+\begin{equation}\label{gap:qbudget}
+ \frac{\mathcal D(U,U)}{\kappa}+\|r'\|_2^2-\|r\|_2^2\le\eps^2,
+ \qquad \|r'\|_2^2\ge4\|r\|_2^2,\qquad c^2\ge1-\eps^2/3 .
+\end{equation}
+For smooth mean-zero $\psi$ take $W_\psi$ harmonic with Neumann
+data $\kappa\psi$ and boundary mean zero. Its trace is $T\psi$ for
+the self-adjoint operator of Section~\ref{sec:ricgap}. Put $L=I-T$.
+Formula \eqref{ric:harm} and the polarization immediately following
+it, with the present normalization of the measures, give
+\begin{align*}
+ \|(L\psi)'\|_2^2+\frac{\mathcal D(W_\psi,W_\psi)}{\kappa}
+  &\le \|\psi'\|_2^2-\kappa^2\|\psi\|_2^2,\\
+ \langle f',(L\psi)'\rangle&=\mathcal D(U,W_\psi)/\kappa .
+\end{align*}
+For this proof take $W=W_g$ and $w=Tg$. Thus $W$ has prescribed
+normal derivative $\kappa g$. Set $v=w-g$, $x=1-\kappa^2$ and
+$z=\|v'\|_2^2$.
+In particular $0\le z\le x<1$ and
+$\|\Hess W\|_{2,M}^2\le\kappa(x-z)$.
+Self-adjointness and $-g''=g$ give
+\[
+ c\langle v,\psi\rangle=\langle r',(L\psi)'\rangle-
+                  \mathcal D(U,W_\psi)/\kappa .
+\]
+Applying Cauchy--Schwarz to the two terms together gives
+\begin{equation}\label{gap:qdual}
+ |\langle v,\psi\rangle|\le
+ a\big(\|\psi'\|_2^2-\kappa^2\|\psi\|_2^2\big)^{1/2},\qquad a=0.0082 ,
+\end{equation}
+since $\mathcal D(U,U)/\kappa+\|r'\|_2^2\le4\eps^2/3$
+and $2\eps/(\sqrt3 c)<a$.
+Taking $\psi=g,v$ gives
+\[
+ |\langle v,g\rangle|\le G:=a\sqrt x,\qquad
+ \|v\|_2^2\le V:=a\sqrt z .
+\]
+
+\medskip
+\noindent\textit{The interior mass along normals.}
+Green's identity gives $\int_M W\Delta U=-\kappa c$. We claim that
+\begin{align}
+ 0.49995(1-x)&<\kappa\|W\|_{2,M}^2 \nonumber\\
+ &\le \frac14+\frac{2G}{3}+\frac V2+
+ \left(\frac1{24}+\sqrt{\frac V{108}}\right)
+        \sqrt{\frac{x-z}{1-x}}+\frac{x-z}{96(1-x)} .
+ \label{gap:qnormal}
+\end{align}
+The first inequality follows by Cauchy--Schwarz since
+$c^2/(2+2\eps^2)>0.49995$.
+
+Use inward unit normals up to their cut times. These coordinates
+cover the interior up to a set of area zero
+\cite[Proposition~3.5 and Lemma~3.9]{Sakurai}. For a fixed
+boundary point $s$ write $J(t)$ for the normal Jacobian at distance
+$t$. Before the cut time it is positive and satisfies
+$J''=-KJ\le0$ with $K$ the Gaussian curvature, $J(0)=1$ and
+$J'(0)=-k(s)\le-\kappa$. Thus the cut time is at most $1/\kappa$.
+Concavity gives $J(t)\le1-\kappa t$ and
+\[
+ \frac{J(t)}{J(u)}\le\frac{1-\kappa t}{1-\kappa u}
+ \quad(0\le u\le t<\text{cut time}),
+\]
+by differentiating $J(t)/(1-\kappa t)$. Along this normal write
+\[
+ W=W_0+R,\qquad W_0=(1-\kappa t)g(s)+v(s),\qquad
+ R=\int_0^t(t-u)H(s,u)\dd u ,
+\]
+where $H=\partial_t^2W$. Since $\Hess W$ has trace zero in dimension
+two, $\|H\|_{2,M}^2\le\kappa(x-z)/2$.
+Integrating $W_0^2$ with density $1-\kappa t$ up to $1/\kappa$
+gives $\kappa\|W_0\|_{2,M}^2\le1/4+2G/3+V/2$.
+For the remainder apply Cauchy--Schwarz to its integral with
+weights $J(u)$ and $1/J(u)$. Bound the integral of $H^2 J$
+up to $t$ by the one up to the cut time on that normal. The
+Jacobian ratio bound and integration over $s$ now give
+\[
+ \|R\|_{2,M}^2\le\frac{\|H\|_{2,M}^2}{48\kappa^4},\qquad
+ \int_0^{1/\kappa}\int_u^{1/\kappa}
+ (t-u)^2\frac{1-\kappa t}{1-\kappa u}\dd t\dd u=\frac1{48\kappa^4}.
+\]
+For the cross term interchange the normal integrals first. After
+factoring out $J(u)$, the coefficients of $|g(s)|$ and $|v(s)|$
+are bounded, respectively, by
+\[
+ \int_u^{1/\kappa}(t-u)\frac{(1-\kappa t)^2}{1-\kappa u}\dd t
+ =\frac{(1-\kappa u)^3}{12\kappa^2},\qquad
+ \int_u^{1/\kappa}(t-u)\frac{1-\kappa t}{1-\kappa u}\dd t
+ =\frac{(1-\kappa u)^2}{6\kappa^2}.
+\]
+Use $J(u)\le1-\kappa u$ once more and Cauchy--Schwarz to obtain
+\[
+ \left|\int_M W_0 R\right|\le
+ \frac{\|H\|_{2,M}}{\kappa^2}
+ \left(\frac{1}{12\sqrt{8\kappa}}+
+             \frac{\sqrt V}{6\sqrt{6\kappa}}\right).
+\]
+This proves \eqref{gap:qnormal}. If $x\le0.39$, the upper bound there
+is less than $0.302$ while the lower bound exceeds $0.304$.
+Thus $x>0.39$ and $\kappa^2<0.61$.
+
+\medskip
+\noindent\textit{A bound in the opposite direction.}
+Put $p=w'$ and $Q=|\nabla W|^2$. The disk has a global harmonic
+conjugate $Y$ to $W$. In our orientation $Y'=\partial_\nu W=\kappa g$
+and $\partial_\nu Y=-p$. Fix the additive constant so that
+$Y|_{\bd}=\kappa h$ and put $F=W+iY$. Define
+\[
+ P=\|p\|_2,\qquad B=\|F\|_{\infty,M},\qquad
+ E=\|gw-hp\|_2,\qquad X=\|Q\|_2,\qquad Z=\|Q\|_{2,M}/\sqrt\kappa .
+\]
+We have
+\begin{align*}
+ P^2&\le1+2G+z,\qquad B\le1+\sqrt{\pi\sqrt{zV}},\\
+ E^2&\le2+4G+2V+z .
+\end{align*}
+Indeed $\langle g',v'\rangle=\langle g,v\rangle$. For $B$ use the
+maximum principle and $\|v\|_\infty^2\le\pi\|v\|_2\|v'\|_2$.
+Indeed each of the two arcs from a zero of $v$ to a maximum of
+$|v|$ contributes at least $\|v\|_\infty^2$ to
+$\int_0^{2\pi}|(v^2)'|\dd s$.
+For $E$ expand $gw-hp=1+gv-hv'$ and use
+$\|gv-hv'\|_2^2=\int_{\partial M}((3g^2-1)v^2+h^2v'^2)$.
+
+We next bound the fourth moment of the gradient on the boundary.
+Bochner's identity gives $\Delta Q\ge0$ and hence
+$\int_{\bd}Q\partial_\nu Q=\int_M(|\nabla Q|^2+Q\Delta Q)\ge0$.
+The harmonic equation in the normal and tangent frame gives
+\[
+ Q=p^2+\kappa^2 g^2,\qquad
+ \tfrac12\partial_\nu Q=\kappa g'p-\kappa g p'-k Q
+ \quad\text{on }\bd .
+\]
+Multiply by $Q$ and integrate by parts, using
+$-g p^2 p'=-(g/3)(p^3)'$ and $-g^3p'$ for the two terms with
+$p'$. Since $k\ge\kappa$, this yields
+\[
+ X^2\le\int_{\bd}g'\left(\tfrac43 p^3+4\kappa^2 g^2 p\right).
+\]
+Writing $p^3=p(Q-\kappa^2g^2)$ gives
+\[
+ X^2\le\tfrac43\langle g'p,Q\rangle+
+        \tfrac83\kappa^2\langle g'g^2,p\rangle
+ \le\tfrac43 PX+0.576P ,
+\]
+since $\|g'g^2\|_2^2=1/8$ and $\kappa^2<0.61$.
+For $D=|F|^2/2$ we have $\Delta D=2Q$,
+$\partial_\nu D=\kappa(gw-hp)$ and $|\nabla D|=|F|\sqrt Q$.
+Also $|\nabla Q|=\sqrt{2Q}\,|\Hess W|$ by the trace-free property.
+Integrating $\Div(Q\nabla D)$ therefore gives
+\[
+ Z^2\le EX/2+B\sqrt{x/2}\,Z .
+\]
+
+The real tensor $S=\operatorname{Re}(F\,\mathrm dF\otimes\mathrm dF)$
+is trace-free and divergence-free. Indeed, extending the metric
+complex bilinearly, $\langle\mathrm dF,\mathrm dF\rangle=0$ by
+the Cauchy--Riemann equations. The divergence of the complex tensor
+vanishes by the product rule, since $\Delta F=0$ and
+$\Hess F(\nabla F,\cdot)=\tfrac12\mathrm d\langle\mathrm dF,\mathrm dF\rangle$.
+From $\mathrm dF(\nu)=\kappa g-ip$ and
+$\mathrm dF(\tau)=p+i\kappa g$ we obtain
+\[
+ A=S(\nu,\tau)/\kappa=2wgp+h(p^2-\kappa^2g^2).
+\]
+The identities $|S|=\sqrt2|F|Q$ and $|S(\nu,\tau)|\le|F|Q$ give
+\[
+ \|A\|_2\le\min(2BP+X,BX/\kappa),\qquad
+ C=\left(2B^2Z^2+\tfrac43\|A\|_2^2\right)^{1/2}.
+\]
+Integration by parts using $\partial_\nu U=0$ gives
+$\kappa\langle f',A\rangle=\int_M\langle(\Hess U)^\circ,S\rangle$.
+By \eqref{gap:qbudget}, $\tfrac34\|r'\|_2^2+
+\mathcal D(U,U)/\kappa\le\eps^2$. Therefore
+\[
+ c|\langle g',A\rangle|\le
+ \sqrt{\mathcal D(U,U)/\kappa}\,\sqrt2 BZ+
+ \|r'\|_2\|A\|_2\le\eps C .
+\]
+Substitute $w=g+v$ and integrate by parts to get
+\[
+ \langle g',A\rangle=-\frac{x}{4}
+ +\left\langle v,\frac{5\cos(3s)-\cos s}{2}\right\rangle
+ +\int_{\partial M}\big(\cos(2s)v^2-h^2v'^2\big).
+\]
+Applying \eqref{gap:qdual} to the displayed Fourier polynomial
+and using $\eps/c<0.007072$ yields
+\begin{equation}\label{gap:qiteration}
+ x\le4\left(0.007072C+a\sqrt{50+6.5x}+V\right).
+\end{equation}
+
+\medskip
+\noindent\textit{Numerical comparison.}
+The first two columns below are upper bounds for $x,z$.
+The remaining entries are successive upper bounds rounded up
+to three decimal places before use. All expressions used to bound
+these entries are increasing in the input bounds. Use $\pi<3.142$,
+enclose square roots from above at fourteen decimal places and
+apply
+\[
+ X\le\tfrac23P+\sqrt{4P^2/9+0.576P},\qquad
+ Z\le B\sqrt{x/8}+\sqrt{B^2x/8+EX/2}.
+\]
+Use $2BP+X$ in the first row and $BX/\sqrt{1-x}$ afterwards.
+The last column is the resulting bound from \eqref{gap:qiteration}.
+\[
+ \setlength{\arraycolsep}{3.4pt}
+ \begin{array}{cc|ccccccc|c}
+ x&z&P&B&E&X&Z&\|A\|_2&C&x_{\rm new}\\ \hline
+ 1&1&1.420&1.534&1.747&2.256&2.048&6.613&8.835&0.530\\
+ 0.540&0.540&1.246&1.424&1.606&2.018&1.696&4.237&5.967&0.433\\
+ 0.440&0.440&1.205&1.393&1.573&1.961&1.611&3.651&5.277&0.410\\
+ 0.415&0.220&1.110&1.303&1.500&1.830&1.506&3.118&4.546&0.383
+ \end{array}
+\]
+Since $z\le x$, the first three rows give $x\le0.415$.
+If $z\ge0.220$ then $x-z\le0.195$. With $V\le G$ the upper
+bound in \eqref{gap:qnormal} is now less than $0.288$ and the lower
+bound exceeds $0.292$. Hence $z<0.220$. The final row gives
+$x\le0.383$, contradicting $x>0.39$. Restoring the original length
+scale proves the lower bound. Proposition~\ref{plane} gives the upper
+bound. The accompanying file \texttt{surface-check.py} verifies the
+numerical inequalities and the table by rational arithmetic.
+\end{proof}
+
+\section{Euclidean near-extremizers of the trace inequality}\label{sec:gap}
+
+We now describe the Euclidean sequences approaching equality in
+\eqref{trace}.
+Write $m=n-1$ and let $\kappa>0$ be any lower bound on the principal
+curvatures of a bounded smooth convex domain $\Omega\subset\R^n$.
+For a function $U\in H^2(\Omega)$ with zero normal derivative and
+nonconstant trace $f$, put
+\[
+ T(U)=\frac{\int_\Omega(\Delta U)^2}
+                {\kappa\int_{\partial\Omega}|\nabla_{\partial\Omega}f|^2},
+ \qquad
+ P(U)=\frac{\int_{\partial\Omega}|\nabla_{\partial\Omega}f|^2}
+   {\lambda_1(\partial\Omega)\min_c\int_{\partial\Omega}(f-c)^2}.
+\]
+Thus $T\ge n/m$, $P\ge1$, and the infimum of $TP$ on this domain is
+$\xi_1/(\kappa\lambda_1)$.
+
+On $(-1,1)$ let $a_*(s)=(1-s^2)^{m-1}$ and define
+\[
+ R_m(v)=\frac{\int_{-1}^1 a_*v'^2\dd s}
+   {\min_c\int_{-1}^1a_*(v-c)^2\dd s},\qquad
+ \mu_m=\inf_v R_m(v),\qquad p(s)=s-\frac{s^3}{3},
+\]
+where the infimum is over smooth nonconstant functions on $[-1,1]$.
+
+\Needspace{8\baselineskip}
+\begin{theorem}\label{gap:main}
+For any sequence of the above domains and tests in fixed dimension,
+\[
+ T(U_j)\longrightarrow\frac{n}{n-1}
+ \quad\Longrightarrow\quad
+ \liminf_j P(U_j)\ \ge\ \frac{R_m(p)}{\mu_m}>1 .
+\]
+In this case normalize the longest John semiaxis to $[0,e_1]$
+by similarities. A subsequence collapses to an interval on this
+axis. With the transverse dilations and affine normalizations
+below, the section volumes and projected boundary measures tend to
+positive multiples of $(1-s^2)^m$ and $a_*(s)\dd s$, respectively,
+and the traces converge to $p$.
+\end{theorem}
+
+The central difficulty is that different transverse widths may tend to
+zero at unrelated rates. Rescaling each axis separately gives a compact
+family of convex bodies. The trace deficit then forces collapse onto
+one axis and determines the limiting axial function from the section
+volumes. To determine the boundary measure as well, we vary the section
+parameter and a Minkowski summand simultaneously. Equality in just one
+direction of this two-variable concavity forces the mixed derivative
+to vanish.
+
+\subsection{Normalized domains and compactness}
+
+We use John's ellipsoid theorem, the Brunn--Minkowski inequality and
+the first mixed volume formula in their usual Euclidean forms
+\cite{JohnGap,SchneiderGap}. We first record the convexity estimate
+responsible for the limiting curvature term. If $X,Y\in\overline\Omega$
+and $0<\theta<1$, then
+\begin{equation}\label{gap:lens}
+ (1-\theta)X+\theta Y+
+ \frac{\kappa}{2}\theta(1-\theta)|X-Y|^2\overline\B^n
+ \subset\overline\Omega .
+\end{equation}
+Indeed the domain lies in every tangent ball of radius
+$1/\kappa$ with center on the inward normal. To see containment,
+restrict the support function to a unit-speed great circle of normals
+starting at the contact normal. The support function $h$ satisfies
+$h''+h\le1/\kappa$, since the eigenvalues of
+$\nabla_{\mathbb S}^2h+hI$ are the principal radii, as follows by
+differentiating the inverse Gauss map $\nabla_{\mathbb S}h+h\nu$.
+The tangent ball has equality and matching initial data. The variation
+of constants formula with kernel $\sin(t-s)$ compares the two functions
+up to distance $\pi$. The balls intersect in $\overline\Omega$, since
+each lies in the corresponding supporting half-space. In a ball of
+radius $b$ the squared distance of the convex combination from its
+center is at most $b^2-\theta(1-\theta)|X-Y|^2$. This proves
+\eqref{gap:lens}.
+
+Normalize by translations, rotations and a common scaling so that
+the John ellipsoid of $\overline\Omega_j$ is $D_j\overline\B^n$ with
+\[
+ D_j=\operatorname{diag}(1,d_{2j},\ldots,d_{nj}),\qquad
+ 1\ge d_{2j}\ge\cdots\ge d_{nj}>0 .
+\]
+Use $\kappa_j$ for the curvature bound after scaling. Both quotients
+are invariant. Write
+\[
+ K_j=D_j^{-1}\overline\Omega_j,\qquad
+ B_j=\kappa_jD_j^{-1}.
+\]
+Then $\overline\B^n\subset K_j\subset n\overline\B^n$.
+Applying \eqref{gap:lens} at the midpoint of $\pm e_1$ gives
+$\kappa_j/2\le n d_{nj}$. After passage to a subsequence,
+$K_j\to K$ in Hausdorff distance, $D_j\to D$ and $B_j\to B$.
+
+Subtract the volume mean and scale the values of $U_j$ so that, on
+$K_j$, the fields
+\[
+ u_j=U_j\circ D_j,\quad V_j=(\nabla U_j)\circ D_j,\quad
+ H_j=(\nabla^2 U_j)\circ D_j,\quad h_j=\tfrac1n\tr H_j
+\]
+satisfy $\int_{K_j}u_j=0$ and $\int_{K_j}(n h_j)^2=1$.
+All differential operators inside the parentheses are in physical
+Euclidean coordinates. Let $\nu_j$ denote the outer normal of $K_j$.
+The boundary Jacobian gives
+\[
+ \frac{\kappa_j}{\det D_j}\dd A_{\partial\Omega_j}
+       =|B_j\nu_j|\dd A_{\partial K_j}
+\]
+under pullback by $D_j$. Since $V_j$ is the full tangential gradient
+on the physical boundary, the trace limit and Reilly's identity give
+\begin{equation}\label{gap:compact}
+ \int_{\partial K_j}|B_j\nu_j|\,|V_j|^2\longrightarrow\frac mn,\qquad
+ \int_{K_j}|H_j-h_j I|^2\longrightarrow0 .
+\end{equation}
+The $L^2$ norms of $V_j,u_j$ are bounded uniformly. Indeed
+$\nabla u_j=D_jV_j$ and
+$\int_{K_j}|V_j|^2=-n\int_{K_j}u_jh_j$, so the convex-domain
+Poincar\'e inequality on $K_j$ suffices. Also
+$\nabla V_j=H_jD_j$ is bounded in $L^2$.
+
+Here are details of the compactness used on the varying bodies.
+Their gauges $g_j(X)=\inf\{s>0:X\in sK_j\}$ are convex, uniformly
+Lipschitz and converge uniformly on compact sets to the gauge of $K$.
+The radial maps $r\omega\mapsto r\omega/g_j(\omega)$ from the unit
+ball are uniformly bi-Lipschitz. The gradients of the gauges converge
+almost everywhere on the sphere. At differentiability points
+this follows by bounding directional derivatives between secant slopes,
+and homogeneity transfers the almost everywhere assertion to the
+sphere. Hence the boundary Jacobians and normals of the radial maps
+converge almost everywhere and are uniformly bounded. After radial
+pullback, Rellich compactness and compactness of the $H^1$ trace into
+$L^2$ give strong convergence in volume and on the boundary of
+$u_j,V_j$ to functions $u,V$ on $K$ and their traces.
+On compact interior subsets the same limits hold weakly in $H^1$ in
+the original $K_j$ coordinates. This identification follows by testing
+against smooth functions and changing variables in the radial maps.
+Extend $h_j$ by zero to a fixed ball and take a weak $L^2$ limit $h$,
+supported in $K$.
+
+Consequently, in the interior of $K$,
+\begin{equation}\label{gap:rank}
+ \nabla u=DV,\qquad \partial_i V_k=h D_{ii}\delta_{ik},
+ \qquad \int_K h=0 .
+\end{equation}
+The last identity uses the Neumann condition. Integration against
+the physical coordinate functions also gives
+\[
+ \int_K V_i=-n D_{ii}\int_K X_i h(X)\dd X .
+\]
+In particular the components with $D_{ii}=0$ vanish. If two diagonal
+entries of $D$ were positive, \eqref{gap:rank} and commutation of
+distributional derivatives would imply that all derivatives of $h$
+vanish. Then $h=0$, hence $V=0$ by the mean identities. This
+contradicts the boundary limit in \eqref{gap:compact}. Thus
+\[
+ D=\operatorname{diag}(1,0,\ldots,0),\qquad
+ B=\operatorname{diag}(0,B'),\qquad B'\ne0.
+\]
+In the last assertion we used $\kappa_j\le2n d_{nj}$ and
+$\int_{\partial K}|B\nu|\,|V|^2=m/n$, the latter following from
+\eqref{gap:compact} and strong trace convergence. No relation among the positive entries of $B'$ is
+assumed.
+
+\subsection{The axial profile and the curvature measure}
+
+Write $X=(t,y)\in\R\times\R^m$. Let $I=(\alpha,\beta)$ be the interior
+of the projection of $K$ onto the $t$ axis and let $K_t$ be the closed
+section at $t\in I$. Define
+\[
+ v(t)=|K_t|,\quad R(t)=v(t)^{1/m},\quad
+ a(t)=\int_{\partial K_t}|B'\nu_t|\dd A,\quad E=B'\overline\B^m ,
+\]
+where $\nu_t$ is the outer unit normal in the section. Equivalently
+$E$ is the image of the closed unit ball under the transverse block
+of $B$.
+For $m=1$ the boundary measure counts the two endpoints.
+The functions $v,R,a$ are positive on $I$. In particular a nontrivial
+segment in $E$ gives a positive first variation of volume by projection
+onto its orthogonal complement. This also follows from the mixed
+volume formula below. Coarea on $\partial K$ gives
+\begin{equation}\label{gap:coarea}
+ \int_{\partial K}\psi(t)|B\nu|\dd A=\int_I\psi(t)a(t)\dd t .
+\end{equation}
+Indeed the tangential Jacobian of $t$ is the length of the transverse
+part of $\nu$, and its normalization gives $\nu_t$ for almost every
+slice. The weight vanishes where this Jacobian is zero, including
+any end faces.
+
+By \eqref{gap:rank} and connectedness of the sections we have
+$u=u(t)$, $V=u'(t)e_1$ and $h=u''(t)$, with $u\in H^2_{\rm loc}(I)$.
+The same profiles for $u,V$ hold on the lateral boundary by the
+trace theorem on compact substrips.
+The weak Neumann identity with test $\psi(t)$ passes to the limit as
+\[
+ \int_I v u'\psi'\dd t=-n\int_I v u''\psi\dd t .
+\]
+This holds for all smooth tests on the closed interval, by using smooth
+extensions. Brunn--Minkowski makes $R$ concave, hence locally Lipschitz
+inside $I$. Expanding $(vu')'=nvu''$ now gives
+\[
+ u'=c R
+\]
+for a nonzero constant $c$, since $V$ has nonzero boundary norm.
+Moreover $v u'$ vanishes at both endpoints because its derivative
+is in $L^1(I)$ and the preceding identity permits arbitrary
+endpoint values of $\psi$. Thus $R$ extends continuously by zero at the endpoints.
+From \eqref{gap:compact}, \eqref{gap:coarea} and weak lower
+semicontinuity we obtain
+\begin{equation}\label{gap:lsc}
+ c^2\int_I a R^2\dd t=\frac mn,\qquad
+ n^2c^2\int_I R^m R'^2\dd t\le1 .
+\end{equation}
+
+The physical curvature bound supplies the opposite inequality.
+For $t_-,t_+\in I$,
+\begin{equation}\label{gap:midpoint}
+ K_{(t_-+t_+)/2}
+ \supset \tfrac12(K_{t_-}+K_{t_+})+
+            \tfrac18(t_+-t_-)^2 E .
+\end{equation}
+In fact approximate any pair of points in $K$ by points in $K_j$,
+apply \eqref{gap:lens} to their physical images under $D_j$ and pull
+back the added ball by $D_j^{-1}$. Their physical distance tends to
+$|t_+-t_-|$, and the added ellipsoid converges to the stated
+transverse summand.
+
+Set $F(t,s)=|K_t+sE|^{1/m}$ for $s\ge0$, and write
+\[
+ q(t)=F_s(t,0)=\frac{a(t)}{m R(t)^{m-1}} .
+\]
+The equality is the first mixed volume formula, since $|B'\nu_t|$
+is the support function of $E$ (the matrix $B'$ is diagonal). It holds also for degenerate $E$
+by approximation. On compact subintervals of $I$, the bodies $K_t$
+vary continuously in Hausdorff distance, as follows by interpolating
+each section with points on either side. Minkowski polynomiality of
+$|K_t+sE|$ therefore gives continuity of $F,F_s,F_{ss}$ down to $s=0$.
+For $m=1$ all of this is the addition formula for lengths.
+
+Fix a real number $b$. In \eqref{gap:midpoint} set
+$t_\pm=t\pm z$ and add to the two sections the summands
+$(s\pm bz+z^2/2)E$ respectively. For $s>0$ and sufficiently small
+$|z|$, inclusion and Brunn--Minkowski give
+\[
+ 2F(t,s)\ge F(t-z,s-bz+z^2/2)+F(t+z,s+bz+z^2/2).
+\]
+Test against a nonnegative smooth compactly supported function of
+$t$, shift the integration variables and divide the second difference
+by $z^2$. Taylor expansion in the second argument gives
+\[
+ F_{tt}+2bF_{ts}+b^2F_{ss}+F_s\le0
+\]
+in distributions in $t$. Letting $s\downarrow0$ yields
+\begin{equation}\label{gap:mixed}
+ R''+q+2b q'+b^2F_{ss}(\cdot,0)\le0 \qquad(b\in\R).
+\end{equation}
+
+Taking $b=0$ gives $-R''\ge q\dd t$ as measures. Integration by parts
+now gives
+\begin{equation}\label{gap:reverse}
+ \int_I aR^2\dd t
+ \le m\int_I R^{m+1}\dd(-R')
+ =m(m+1)\int_I R^mR'^2\dd t .
+\end{equation}
+For the endpoint justification, near the left endpoint $R'$ is positive
+and decreasing. At its continuity points,
+\[
+ \int_\alpha^t R^m R'^2\dd s
+ \ge R'(t)R(t)^{m+1}/(m+1).
+\]
+The integral tends to zero by \eqref{gap:lsc}. Reflection treats the
+other end, so there is no boundary term when exhausting $I$ through
+continuity points of $R'$.
+
+The two bounds in \eqref{gap:lsc} force equality in
+\eqref{gap:reverse} since $m+1=n$. Positivity of $R$ on $I$ gives
+$R''+q=0$ there. The linear term in \eqref{gap:mixed} must now
+vanish. Test with any nonnegative smooth compactly supported function
+and let $b$ tend to zero from both sides. We conclude $q'=0$.
+Writing its positive constant value as $q_0$, we have proved
+\begin{equation}\label{gap:profiles}
+ R(t)=\frac{q_0}{2}(t-\alpha)(\beta-t),\qquad
+ a(t)=m q_0R(t)^{m-1},\qquad u'(t)=cR(t).
+\end{equation}
+This argument determines the surface density even when the added
+ellipsoid $E$ has empty interior in $\R^m$.
+
+\subsection{Separation from the first boundary mode}
+
+\begin{proof}[Proof of Theorem~\ref{gap:main}]
+Take a subsequence realizing the lower limit of $P$ and use the
+compactness just proved. The physical boundary energy and variance
+of $f_j$ multiplied by $\kappa_j/\det D_j$ converge respectively to
+$\int_I a u'^2$ and $\min_b\int_I a(u-b)^2$. This follows from strong
+trace convergence, the boundary Jacobian and \eqref{gap:coarea}.
+The limiting variance is positive by \eqref{gap:profiles}.
+
+For any smooth nonconstant $w$ on the projected interval, testing
+the boundary eigenvalue with $w(t)$ gives
+\[
+ \limsup_j\lambda_1(\partial\Omega_j)\le
+ \frac{\int_I a w'^2\dd t}{\min_b\int_I a(w-b)^2\dd t}.
+\]
+Here $w$ is extended smoothly past the endpoints, and the physical
+tangential gradient is bounded by $|w'(t)|$, since the first axis
+has length scale one. After the affine change from $I$ to $(-1,1)$,
+both interval quotients acquire the common factor
+$4/(\beta-\alpha)^2$. By \eqref{gap:profiles} the limiting profile
+of $u$ is a constant plus a nonzero multiple of $p$. This proves
+$\liminf_j P(U_j)\ge R_m(p)/\mu_m$.
+
+To see that $\mu_m>0$, subtract $w(0)$ and apply Cauchy--Schwarz on
+each half-interval using that $a_*$ decreases away from zero.
+For example, on $(0,1)$ one integrates
+$|w(t)-w(0)|^2\le t\int_0^t |w'|^2$ against $a_*(t)$ and reverses
+the integrals. Finally $-(a_*p')'=2m s a_*$. If $p$ attained the
+infimum it would solve $-(a_*p')'=\mu_m a_*p$ in the interior, which
+is impossible since $p$ is cubic. Thus $R_m(p)>\mu_m$.
+The subsequence description follows from \eqref{gap:profiles} and
+the preceding compactness argument.
+\end{proof}
+
+\section{A uniform gap for variable interval weights}
+\label{sec:profiles}
+
+In the Euclidean limit the transverse section determines both its
+volume and the area of its boundary. For thin domains with variable
+transverse metrics these weights admit more freedom. We prove a
+uniform gap directly for the reduced interval quotients, allowing
+both weights to vary. This requires no uniform spectral convergence
+of the original domains as the tube data vary.
+
+Let $m=n-1\ge2$ and consider positive smooth weights $v,a$ on a
+bounded open interval, with $a$ integrable. The section inequality
+of \cite[Proposition~2.1]{N} is
+\begin{equation}\label{gap:pair}
+ a\le -v''+2v'\frac{a'}a-
+       \frac{m}{m-1}v\left(\frac{a'}a\right)^2 .
+\end{equation}
+Write $v=R^m$, $a=mR^{m-1}q$. Completing a square gives the equivalent
+inequality
+\[
+ H:=-R''-q-\frac{R}{m-1}((\log q)')^2\ge0.
+\]
+In particular $R$ is concave. Put $\lambda(a)=
+\inf\int a u'^2/\min_b\int a(u-b)^2$, over smooth nonconstant tests
+constant near both ends, and assume $\lambda(a)>0$.
+The weights do not have to satisfy uniform endpoint bounds.
+
+\begin{theorem}\label{gap:profile}
+There exists $\gamma_m>0$ depending only on $m$ such that for every
+pair satisfying \eqref{gap:pair} and every such test $u$,
+\[
+ \int \frac{((vu')')^2}{v}
+ \ \ge\ \left(\frac{m+1}{m}+\gamma_m\right)
+        \lambda(a)\min_b\int a(u-b)^2 .
+\]
+The same inequality holds on the completion of these tests in the
+sum of the bulk energy and the boundary $L^2(a)$ norm squared.
+\end{theorem}
+
+\begin{proof}
+An affine change of variable and common rescaling of $R$ allow us to
+use $(0,1)$ and $\sup R=1$. Explicitly, for $t=t_0+Lx$ replace
+$R$ by $cR(t)$ and $q$ by $cL^2q(t)$.
+This preserves the inequality on the weights and the quotient in
+the theorem. Put $g=u'$, $d=R'/R$,
+$A=\int a g^2$ and $J=\int ((vg)')^2/v$.
+Integration by parts gives
+$J=\int v(g'^2+m d^2g^2-mR''g^2/R)$.
+Combining this with $J=\int v(g'+mdg)^2$ yields
+\begin{equation}\label{gap:squares}
+ mJ-(m+1)A=m\int v(g'-dg)^2+
+ (m+1)m\int vg^2\left(\frac{((\log q)')^2}{m-1}+\frac H R\right).
+\end{equation}
+Suppose the assertion fails and normalize a minimizing sequence by
+$A=1$ and $\int au=0$. Then $J\to(m+1)/m$,
+$\lambda(a)\int au^2\to1$ and both terms on the right of
+\eqref{gap:squares} tend to zero. We suppress the sequence index.
+
+First we show that $\int ag^2$ cannot escape to an endpoint. On
+$[x/2,2x]$ for $0<x\le1/4$, positivity and concavity give
+$R(t)\asymp R(x)$ and $|R'(t)|\le C R(x)/x$.
+Consequently
+\[
+ \int_{x/2}^{2x}q\le C R(x)/x,\qquad
+ \int_{x/2}^{2x}((\log q)')^2\le C_m/x .
+\]
+By Cauchy--Schwarz the second estimate bounds the oscillation of
+$\log q$ on the indicated interval. Comparing the value at $x$ with
+the average and using the first estimate yields $x^2a(x)/v(x)\le C_m$.
+We differentiate the weighted energy density to obtain
+\[
+ (xag^2)'=(1+(m+1)xd)ag^2+
+             xag^2(\log q)'+2xag(g'-dg).
+\]
+On $(0,\delta)$ with $\delta$ sufficiently small depending only on
+$m$, the first coefficient is at least $1/2$ since
+$d\ge-1/(1-x)$. By Cauchy--Schwarz, $A=1$ and the bound on
+$x^2a/v$, the integrals of the absolute values of the last two terms
+are $o(1)$ by \eqref{gap:squares}. Hence
+$\int_0^t ag^2\le2t a(t)g(t)^2+o(1)$ uniformly for $t\le\delta$.
+For each $0<b<\delta^2$ some $t\in[b,\sqrt b]$ satisfies
+$t a(t)g(t)^2\le2/|\log b|$, by averaging against $\dd t/t$.
+This proves tightness at zero, and reflection gives tightness at one.
+
+On compact interior intervals $R\ge\min(x,1-x)$ and the normalized
+concave functions are uniformly Lipschitz. The same integral
+estimates for $q$ and $(\log q)'$ on compact subintervals give local
+uniform boundedness and equicontinuity of $q$. Also $vg$ is bounded
+in $H^1_0(0,1)$ since $v\le1$ and $J$ is bounded. Passing to a
+subsequence, $R,q,g$ converge locally uniformly and $vg$ converges
+uniformly up to the endpoints. The limit of $q$ is either strictly
+positive everywhere or zero everywhere in the interior by the
+oscillation bound. Tightness and $A=1$ exclude the latter and exclude
+a zero limit for $g$.
+
+Denote the limits by the same letters. The first square in
+\eqref{gap:squares} makes the limit of $g/R$ a nonzero constant $c$,
+since $(g/R)'=(g'-dg)/R$ before passage to the limit.
+The other terms then imply that $q$ is constant and $R''=-q$ in
+distributions on the interior. Indeed the sequence of logarithmic
+derivatives tends to zero in local $L^2$ and the nonnegative
+remainders $H$ tend to zero in local $L^1$.
+The uniform limit of $vg$ is $cR^{m+1}$ with zero endpoint values.
+Thus the limiting $R$ is $q x(1-x)/2$.
+
+Finally $\lambda(a)$ stays bounded above by testing with a fixed
+nonconstant compactly supported function. Its weighted variance is
+bounded below by the variance on an interior interval where the test
+varies. Write $\lambda_*$ for a subsequential limit.
+The functions $\lambda(a)u$ are bounded in local $L^2$ by
+$\lambda(a)\int au^2\to1$, and their derivatives converge locally
+uniformly to $\lambda_* cR$. Pass to a locally uniform limit $z$.
+Cauchy--Schwarz for the nonnegative form
+$\int ag^2-\lambda(a)\min_b\int a(u-b)^2$
+against compactly supported tests gives in the limit
+\[
+ -(a cR)'=a z,\qquad z'=\lambda_* c R .
+\]
+Since $a=mq R^{m-1}$ in the limit, $z=-mcR'$, which would imply
+$m q=\lambda_* R$. This is impossible for the positive quadratic
+profile, including when $\lambda_*=0$. The completion statement follows
+by continuity.
+\end{proof}
+
 \section*{Acknowledgment}
 
-I asked Astra, an AI assistant from OpenAI, to prioritize open problems
-with progress by several groups and to look for further uses of the
-methods in my earlier work. The starting point here was the distinction
-between section volume and boundary area in my work on collapsing
-balls \cite{N}. Astra identified the Wang--Xia conjecture, developed
-the Euclidean construction and the estimates, checked the calculations
-and literature, and drafted the manuscript.
+I asked Astra, an AI assistant from OpenAI, to prioritize open
+problems with progress by several groups and to look for further
+uses of methods from my earlier work. The distinction between
+section volume and boundary area in my work on collapsing balls
+\cite{N} led to the choice of the two weights in the Euclidean
+construction. Astra identified the Wang--Xia problem, developed
+the counterexamples and the estimates in the first version, and
+worked out the uniform lower bound, the limiting laws and the
+surface estimate in this revision. Astra also checked the proofs
+and literature, wrote the arithmetic verification script and
+drafted the manuscript.
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{99}
 \setlength{\itemsep}{2bp}
 \setlength{\parsep}{0pt}
 \raggedright
@@ -773,6 +2363,12 @@ and literature, and drafted the manuscript.
 Z. He,
 A positively Ricci curved counterexample to the Wang--Xia biharmonic Steklov conjecture,
 \href{https://worldresearchstate.com/research/papers/WRS-P003464/v/1/}{WRS-P003464-v1}, 4 December 2026.
+
+\bibitem{JohnGap}
+F. John,
+Extremum problems with inequalities as subsidiary conditions,
+in \emph{Studies and Essays Presented to R. Courant on his 60th Birthday},
+Interscience, New York, 1948, 187--204.
 
 \bibitem{LXZ}
 Z. Lv, C. Xiong and Y. Zou,
@@ -789,6 +2385,16 @@ collapsing balls, \href{https://ghoulrabbit.github.io/sharp-steklov-collapsing-b
 R. C. Reilly,
 Applications of the Hessian operator in a Riemannian manifold,
 Indiana Univ. Math. J. \textbf{26} (1977), 459--472.
+
+\bibitem{Sakurai}
+Y. Sakurai,
+Rigidity of manifolds with boundary under a lower Ricci curvature bound,
+\arxiv{1404.3845v5}.
+
+\bibitem{SchneiderGap}
+R. Schneider,
+\emph{Convex Bodies: The Brunn--Minkowski Theory},
+second expanded edition, Cambridge University Press, 2014.
 
 \bibitem{WX}
 Q. Wang and C. Xia,
