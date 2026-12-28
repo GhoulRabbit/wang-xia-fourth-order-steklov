@@ -1,0 +1,811 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[hmargin=27mm,top=23mm,bottom=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,needspace,fontspec,unicode-math,microtype}
+\usepackage[hidelinks]{hyperref}
+\setmainfont{Times New Roman}
+\setmathfont{texgyretermes-math.otf}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{6bp}
+\setlength{\parindent}{1.15em}
+\raggedbottom
+\widowpenalty=6500
+\clubpenalty=6500
+\AtBeginDocument{\fontsize{12bp}{19bp}\selectfont}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\B}{\mathbb B}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\II}{\mathrm{II}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\Hess}{\operatorname{Hess}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Ent}{\operatorname{Ent}}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\E}{\mathcal E}
+
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:\,#1}}
+\newcommand{\bd}{\partial M}
+\newcommand{\WW}{\mathcal W}
+\newcommand{\vol}{\operatorname{vol}}
+\hypersetup{pdftitle={Counterexamples to the Wang--Xia fourth-order Steklov conjecture in every dimension},pdfauthor={Zirun Nie},pdflang={en}}
+\begin{document}
+\begin{center}
+{\fontsize{19bp}{23bp}\selectfont\bfseries
+Counterexamples to the Wang--Xia fourth-order\\
+Steklov conjecture in every dimension\par}
+\vspace{6pt}{\large Zirun Nie\par}
+{\small Qiuzhen College, Tsinghua University\par}
+\vspace{3pt}Version 1.0, 28 December 2026
+\end{center}
+
+\noindent\textbf{Abstract.}
+We construct counterexamples to the fourth-order Steklov conjecture of
+Qiaoling Wang and Changyu Xia in every dimension $n\ge2$, on real analytic
+strictly convex domains in Euclidean space and in round spheres of any
+prescribed positive curvature.
+Under nonnegative Ricci curvature and a positive lower bound $\kappa$ on the
+boundary principal curvatures, they proposed
+$\xi_1\ge (n+2)\kappa\lambda_1(\partial M)/(n-1)$.
+We show that the best coefficient lies between $n/(n-1)$ and
+$n/(n-1)+1/(16n^2)+O(n^{-3})$.
+The coefficient $n/(n-1)$ in the underlying Neumann trace inequality is
+sharp in each fixed dimension. On a round sphere the optimal Steklov
+coefficient in a ball of radius $r$ converges to the Euclidean one
+as $r\downarrow0$.
+After rescaling, our domains collapse to an interval. A quadratic correction across the
+sections enforces the Neumann condition and makes the Hessian asymptotically
+pure trace. An independent lower bound for the boundary spectral gap
+controls the loss in passing to the Steklov eigenvalue.
+
+\section{The fourth-order Steklov inequality}
+
+Let $M^n$ be a compact connected smooth Riemannian manifold with nonempty
+smooth boundary, $n\ge2$. Take $\Delta=\Div\nabla$, let $\nu$ be the outward
+unit normal and write $\II(X,Y)=\langle\nabla_X\nu,Y\rangle$. Assume that
+\begin{equation}\label{geometry}
+ \Ric_M\ge0,\qquad \II\ge\kappa g_{\bd},\qquad \kappa>0 .
+\end{equation}
+Write $\lambda_1(\bd)$ for the first positive eigenvalue of $-\Delta_{\bd}$.
+The boundary is connected under \eqref{geometry}, as also follows from
+Reilly's formula applied to the harmonic extension of data constant on each
+boundary component. Let $\xi_1(M)$ be the first positive eigenvalue of
+\begin{equation}\label{biharmonic}
+ \Delta^2 U=0\quad\text{in }M,\qquad
+ \partial_\nu U=0,\quad \partial_\nu\Delta U+\xi U=0\quad\text{on }\bd .
+\end{equation}
+Its variational characterization \cite[(1.19)]{WX} is
+\begin{equation}\label{min}
+ \xi_1(M)=
+ \inf_{\substack{U\in H^2(M),\ \partial_\nu U=0\\
+          \int_{\bd}U=0,\ \int_{\bd}U^2>0}}
+ \frac{\int_M(\Delta U)^2}{\int_{\bd}U^2}.
+\end{equation}
+
+Wang and Xia \cite[p.~13, conjecture (3.52)]{WX} proposed that
+\begin{equation}\label{proposed}
+ \xi_1(M)\ge \frac{n+2}{n-1}\,\kappa\lambda_1(\bd),
+\end{equation}
+with equality precisely on Euclidean balls of radius $1/\kappa$.
+Xiong \cite[Theorem~5]{X} proved the bound on rotationally symmetric warped
+balls for $n=2$ and $n\ge4$. Lv, Xiong and Zou \cite[Theorem~18 and
+Conjecture~21]{LXZ} settled the remaining warped case $n=3$.
+Z. He \cite{He} constructed a counterexample on $D^2\times\mathbb S^3$
+with a doubly warped metric of positive Ricci curvature. We obtain
+counterexamples diffeomorphic to balls in every dimension, including
+two. They occur in arbitrarily small regions of flat space and of
+each round sphere. We also estimate the optimal coefficient.
+For general manifolds Xia and Wang \cite[Theorem~1.3]{XW} proved the
+strict lower bound with coefficient $n/(n-1)$. See also
+\cite[Theorem~1.6 with $\beta=0$]{WX}.
+
+Put $m=n-1$. Define $C_n$ as the infimum of
+$\xi_1(M)/(\kappa\lambda_1(\bd))$ under \eqref{geometry}, and $C_n^{\rm E}$
+as the corresponding infimum over bounded strictly convex Euclidean
+domains with real analytic boundary.
+\begin{theorem}\label{theorem}
+For every $n\ge2$ we have
+\begin{equation}\label{main}
+ \frac{m+1}{m}\ \le\ C_n\ \le\ C_n^{\rm E}\
+ \le\ \frac{m+1}{m}\left(1+
+ \frac{2m^2+16m+10}{(2m^2+4m+1)(12m^2+36m+20)}
+ \right)
+ \ <\ \frac{m+3}{m}.
+\end{equation}
+In particular, both infima equal $n/(n-1)+O(n^{-2})$, with the upper
+bound in \eqref{main} exceeding $n/(n-1)$ by
+$1/(12n^2)+O(n^{-3})$ as $n\to\infty$.
+\end{theorem}
+
+Proposition~\ref{asymptotic} improves the leading error coefficient to
+$1/16$, and Proposition~\ref{plane} gives $C_2^{\rm E}<2.002058$.
+Theorem~\ref{round} transfers the estimates to round spheres and
+identifies the limit of their local optimal coefficients.
+Corollary~\ref{localric} gives counterexamples in every open set
+with nonnegative Ricci curvature.
+
+The two inequalities in the general lower bound behave differently on
+our examples. For $U\in H^2(M)$ with $\partial_\nu U=0$,
+Reilly's identity \cite{Reilly} gives
+\begin{align}
+ \frac{n-1}{n}\int_M(\Delta U)^2
+ &=\int_{\bd}\II(\nabla_{\bd}U,\nabla_{\bd}U)
+  +\int_M\Ric(\nabla U,\nabla U) \nonumber\\
+ &\quad+\int_M\left|\Hess U-\frac{\Delta U}{n}g\right|^2 .\label{reilly}
+\end{align}
+Consequently
+\begin{equation}\label{trace}
+ \int_M(\Delta U)^2\ge
+ \frac{n}{n-1}\,\kappa\int_{\bd}|\nabla_{\bd}U|^2 .
+\end{equation}
+Applying the boundary Poincar\'e inequality to \eqref{trace} gives the lower
+bound in \eqref{main}. For a nonconstant boundary trace equality in
+\eqref{trace} is impossible. Indeed a pure-trace Hessian has zero mixed
+normal--tangential entries, whereas differentiating $\partial_\nu U=0$
+tangentially gives
+$\Hess U(X,\nu)=-\II(X,\nabla_{\bd}U)$.
+For $H^2$ equality one may first use
+$\frac{n-1}{n}\nabla\Delta U=-\Ric(\nabla U,\cdot)$ in distributions
+and Neumann regularity to bootstrap to smoothness.
+
+\begin{theorem}\label{gradient}
+For each $n\ge2$, the largest universal coefficient in \eqref{trace}
+is $n/(n-1)$, even on real analytic strictly convex Euclidean domains.
+\end{theorem}
+
+The issue in \eqref{trace} can already be seen in a thin plane domain.
+An axial test $U(x,y)=u(x)$ has zero second derivative across the section
+and generally fails the Neumann condition along the two sides. A quadratic
+term in $y$ can enforce the boundary condition. Its size tends to zero
+with the thickness, while its second derivative contributes at leading
+order. We choose the width and $u$ so that this derivative agrees with the
+axial second derivative. The same construction works with round
+sections in higher dimensions. The remaining task for \eqref{main} is to
+bound the boundary spectral gap from below, including the effect of both
+ends of the domain.
+
+\section{Thin convex domains and their boundary eigenvalues}
+
+Set
+\[
+ L=\sqrt{2m},\qquad H(t)=m-\tfrac12t^2,\qquad h(t)=H(t)/m .
+\]
+For $\eps>0$ and $0<\delta<m$ consider the Euclidean domain
+\begin{equation}\label{domain}
+ \Omega_{\eps,\delta}=
+ \left\{(x,y)\in\R\times\R^m:
+  \frac{x^2}{2}+\sqrt{|y|^2+\eps^4\delta^2}<\eps^2m\right\}.
+\end{equation}
+In the variables $x=\eps t$, $y=\eps^2 z$ its sections are the balls
+\begin{equation}\label{radius}
+ |z|<r(t)=\sqrt{H(t)^2-\delta^2},\qquad
+ |t|<T=\sqrt{2(m-\delta)} .
+\end{equation}
+Thus the parameter $\delta$ rounds off the two ends.
+We first let $\eps\downarrow0$ at fixed $\delta$, then
+$\delta\downarrow0$.
+
+\begin{lemma}\label{geometry-lemma}
+For fixed $\delta$ and all sufficiently small $\eps$, the analytic
+boundary of \eqref{domain} has every principal curvature at least
+$\kappa_\eps=(1+2m\eps^2)^{-1/2}$.
+\end{lemma}
+\begin{proof}
+The defining function on the left of \eqref{domain} is analytic with
+nonvanishing gradient on the boundary. There the squared length of its
+gradient is $\eps^2t^2+r^2/H^2\le1+2m\eps^2$.
+Its Hessian has axial entry one, zero mixed entries and transverse block
+\[
+ \frac1{\eps^2 H}\left(I-\frac{z\otimes z}{H^2}\right)
+ \ \ge\ \frac{\delta^2}{\eps^2m^3}\,I .
+\]
+Restriction to tangent vectors and division by the gradient length
+give the claim.
+\end{proof}
+
+The proof of Theorem~\ref{theorem} needs a lower bound for
+$\lambda_1(\partial\Omega_{\eps,\delta})$. A test function on the
+boundary would give the opposite inequality. We use the following
+one-dimensional estimate, chosen to agree to first order in $1/m$
+with the quotient of the eventual test function.
+
+\begin{lemma}\label{positive}
+Write $a(t)=h(t)^{m-1}$ for $0<t<L$, and put
+\[
+ d=\frac{m^2}{(m+1)(2m+1)},\qquad
+ \Lambda_m=1+\frac{d}{m}.
+\]
+There is a polynomial $G$ with $G(0)=0$, $G'>0$ on $[0,L)$ and
+\begin{equation}\label{barta}
+ -G''-\frac{a'}aG'\ge\Lambda_m G\qquad(0<t<L).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Set $w=t^2/(2m)$ and take $G(0)=0$ with
+\[
+ G'=(1-w)(1-dw+dw^2/4).
+\]
+The factor in parentheses is positive since $0<d<1/2$.
+The factor $1-w$ cancels the denominator in $a'/a$.
+Direct integration and differentiation yield
+\begin{align*}
+ \frac{G}t&=1-\frac{1+d}{3}w+\frac d4w^2-\frac d{28}w^3,\\
+ \frac{-G''-(a'/a)G'}t
+ &=1+\frac dm-d\left(1+\frac3{2m}\right)w
+     +\frac d4\left(1+\frac2m\right)w^2 .
+\end{align*}
+After subtracting $\Lambda_mG/t$ the constant term vanishes and the
+quadratic and cubic coefficients are positive. The linear coefficient is
+\[
+ \frac{2m(1-2d)-d(7-2d)}{6m}
+ =\frac{d}{6m}\left(\frac2m-\frac{3m+1}{(m+1)(2m+1)}\right)>0 .
+\]
+\end{proof}
+
+\begin{proposition}\label{boundary}
+For every fixed $0<\delta<m$,
+\[
+ \liminf_{\eps\downarrow0}\eps^2
+ \lambda_1(\partial\Omega_{\eps,\delta})\ge\Lambda_m .
+\]
+\end{proposition}
+\begin{proof}
+Divide all lengths on the boundary by $\eps$.
+A meridian now has signed arclength from its midpoint
+\[
+ s(t)=\int_0^t q(v)\dd v,\qquad
+ q=\sqrt{1+\eps^2 r'^2}.
+\]
+Write $S=s(T)$ and $b=S/T$. Since $r$ decreases from $r(0)$ to
+zero on $[0,T]$, we have $T\le S\le T+\eps r(0)$, so $b\to1$.
+Also $r'=-tH/r$ and $H/r$ increases on $[0,T)$, making $q$ increasing.
+In particular $s(t)/b\le t$ on $[0,T]$.
+
+Suppose $m\ge2$. The rescaled metric is
+$\mathrm ds^2+\eps^2r(t(s))^2 g_{\mathbb S^{m-1}}$.
+Decompose each boundary function into its spherical mean and
+a remainder of mean zero on each sphere. The two pieces are orthogonal
+for both mass and energy, since differentiation in $s$ commutes with
+spherical averaging. By the spectral gap of the unit sphere the quotient
+of the remainder is at least $(m-1)/(\eps^2m^2)$.
+For the mean we need the interval inequality with density
+$A(s)=r(t(s))^{m-1}$.
+
+For $0<s<S$ put $\tau=s/b$. The logarithmic derivative satisfies
+\begin{align*}
+ -\frac{A'(s)}{A(s)}
+ &=\frac{(m-1)tH}{r^2q}
+  =\frac{(m-1)tH}{r\sqrt{r^2+\eps^2t^2H^2}}\\
+ &\ge\frac{(m-1)t}{H(t)}
+ \ \ge\ \frac{(m-1)\tau}{bH(\tau)}.
+\end{align*}
+Here the first inequality holds for sufficiently small $\eps$ at fixed
+$\delta$, since $\eps^2t^2H^2\le\delta^2$. The second uses
+$\tau\le t$ and $b\ge1$. Lemma~\ref{positive} therefore gives, for
+$F(s)=G(s/b)$,
+\[
+ -(AF')'\ge(\Lambda_m/b^2)\,AF .
+\]
+For a smooth function $V$ vanishing at $0$, integration by parts gives
+\[
+ \int_0^S A V'^2
+ =\int_0^S AF^2\big((V/F)'\big)^2
+  -\int_0^S \frac{(AF')'}{F}V^2
+  +\left[\frac{AF'V^2}{F}\right]_0^S
+ \ge \frac{\Lambda_m}{b^2}\int_0^S AV^2 .
+\]
+The boundary term vanishes at zero since $F(s)\sim s/b$ and $V(s)=O(s)$, and at $S$
+since $A(S)=0$, $F(S)>0$ and $F'$ is bounded. Apply this estimate on
+each half to the spherical mean minus its value at the midpoint.
+For a mean-zero function this subtraction increases the squared norm
+or leaves it unchanged. This proves the desired bound after taking the
+lower limit. It suffices throughout to test smooth boundary functions.
+
+For $m=1$ the rescaled boundary is a closed curve of length $4S$, so the
+rescaled eigenvalue tends to $\pi^2/(4T^2)\ge\pi^2/8>7/6=\Lambda_1$.
+\end{proof}
+
+\section{A quadratic Neumann correction}
+
+In the variables \eqref{radius}, the ratio of section volume to section
+boundary area is $r/m$. The two measures enter differently into
+\eqref{min}. Section volume determines the effective Laplacian, while
+section boundary area determines the norm of the trace.
+We record the construction for general axial data. Let
+$\omega_m$ be the volume of the Euclidean unit $m$-ball.
+
+\begin{proposition}\label{recovery}
+Let $u$ be smooth and odd on $[-L,L]$, constant near each endpoint.
+For sufficiently small $\delta$ and $\eps$ there are smooth functions
+$U=U_{\eps,\delta}$ on $\overline\Omega_{\eps,\delta}$, odd in $x$,
+with $\partial_\nu U=0$. With
+\[
+ B_\eps=m\omega_m\,\eps^{2m-1}m^{m-1},\qquad
+ \mathcal L u=u''+m\frac{h'}h u',
+\]
+they satisfy the following limits, first as $\eps\downarrow0$ and
+then as $\delta\downarrow0$:
+\begin{align}
+ \frac1{B_\eps}\int_{\partial\Omega_{\eps,\delta}}U^2
+ &\longrightarrow \int_{-L}^L h^{m-1}u^2\dd t,\label{mass}\\
+ \frac{\eps^2}{B_\eps}\int_{\partial\Omega_{\eps,\delta}}
+      |\nabla_{\partial\Omega_{\eps,\delta}}U|^2
+ &\longrightarrow \int_{-L}^L h^{m-1}u'^2\dd t,\label{energy}\\
+ \frac{\eps^2}{B_\eps}\int_{\Omega_{\eps,\delta}}(\Delta U)^2
+ &\longrightarrow \int_{-L}^L h^m(\mathcal L u)^2\dd t .\label{bulk}
+\end{align}
+\end{proposition}
+
+\begin{proof}
+Take $\delta$ small enough that $\operatorname{supp}u'\subset(-T,T)$.
+The correction will vanish identically on the boundary. Set
+\begin{align}
+ U(x,y)&=u(t)+\frac{\eps^2}{2}D(t)(|z|^2-r(t)^2),\label{test}\\
+ D(t)&=-\frac{tH(t)u'(t)}{r(t)^2+\eps^2t^2H(t)^2}.\nonumber
+\end{align}
+Both $D$ and $r^2$ are smooth up to the endpoints and $D$ vanishes near
+the tips. The defining function of \eqref{domain} has boundary gradient
+$(\eps t,z/H)$. Since $(r^2)'=-2tH$, its scalar product with
+$\nabla U$ there is
+\[
+ t u'+D(\eps^2t^2H+r^2/H)=0.
+\]
+This verifies the exact Neumann condition. In particular the tangential
+derivative along a meridian is just $u'/(\eps q)$, as the trace equals $u$.
+The area element after angular integration is
+$m\omega_m\eps^{2m-1}r^{m-1}q\dd t$, also valid for $m=1$ with the
+two arcs counted together. Since
+$\int_{-T}^T(q-1)\dd t\le2\eps r(0)$, the first two limits follow
+by letting $r\to H$ as $\delta\to0$.
+
+For the third limit, in physical Euclidean coordinates,
+\[
+ \eps^2\Delta U
+ =u''+mD+\frac{\eps^2}{2}
+       \partial_t^2\!\left[D(t)(|z|^2-r^2)\right] .
+\]
+At fixed $\delta$ the last term tends uniformly to zero, since the
+derivatives of $D$ are supported away from the ends. The first two terms
+tend to $u''+m(r'/r)u'$. Using the section volumes gives the first limit
+of the left side of \eqref{bulk} as
+\[
+ \int_{-T}^T \left(\frac r m\right)^m
+    \left(u''+m\frac{r'}r u'\right)^2\dd t .
+\]
+On the fixed support of the derivatives, $r$ converges smoothly to
+$H=mh$. This proves \eqref{bulk}.
+\end{proof}
+
+\section{The trace constant and the counterexamples}
+
+In the limit $\eps\downarrow0$, $\delta\downarrow0$, the transverse
+entries of $\eps^2\Hess U$ in \eqref{test} tend to $(h'/h)u'$ times
+the identity and the axial entry tends to $u''$. Equating the two
+expressions gives $u'=h$ up to scaling. We therefore use
+\begin{equation}\label{cubic}
+ u(t)=t-\frac{t^3}{6m},\qquad u'=h,\qquad
+ \mathcal L u=-\frac{m+1}{m}t .
+\end{equation}
+To justify the use of this polynomial in Proposition~\ref{recovery},
+take smooth even cutoffs $\chi_j$ equal to zero at distance at most
+$1/j$ from the endpoints and equal to one at distance at least $2/j$,
+with $0\le\chi_j\le1$ and $|\chi_j'|\le Cj$. Set
+$u_j(t)=\int_0^t h(v)\chi_j(v)\dd v$.
+Then $u_j\to u$ in $C^1$ and
+\[
+ \mathcal L u_j=(m+1)h'\chi_j+h\chi_j'
+\]
+is uniformly bounded, since $h$ vanishes at both ends.
+Thus all three right sides in \eqref{mass}--\eqref{bulk} converge to
+those for \eqref{cubic}. In what follows one may take a diagonal
+sequence by choosing $j$, then $\delta$, then $\eps$. At the last
+step we also impose
+$\eps^2\lambda_1(\partial\Omega_{\eps,\delta})\ge\Lambda_m-1/j$
+using Proposition~\ref{boundary} and require $\eps<1/j$.
+
+\begin{proof}[Proof of Theorem~\ref{gradient}]
+All integrals in the rest of this section without limits are over
+$(-L,L)$ with measure $\mathrm dt$. Since $(h^{m+1})'=-(m+1)th^m/m$,
+integration by parts gives
+\begin{equation}\label{quot}
+ \int h^m(\mathcal L u)^2
+ =\frac{(m+1)^2}{m^2}\int t^2h^m
+ =\frac{m+1}{m}\int h^{m+1}
+ =\frac{m+1}{m}\int h^{m-1}u'^2 .
+\end{equation}
+The quotient of \eqref{bulk} by \eqref{energy}, divided by
+$\kappa_\eps\to1$ from Lemma~\ref{geometry-lemma}, therefore approaches
+$(m+1)/m$. Together with \eqref{trace} this proves sharpness.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{theorem}]
+The functions in \eqref{test} have boundary mean zero by reflection.
+By \eqref{min}, \eqref{mass}, \eqref{bulk}, \eqref{quot} and the
+lower bound in Proposition~\ref{boundary},
+\begin{equation}\label{ratio}
+ C_n^{\rm E}\le
+ \frac{m+1}{m\Lambda_m}\,
+ \frac{\int h^{m-1}u'^2}{\int h^{m-1}u^2}.
+\end{equation}
+This last quotient can be evaluated exactly. Since
+$-(h^{m-1}u')'=t h^{m-1}$,
+its numerator equals $\int h^{m-1}tu$.
+Writing $M_k=\int t^{2k}h^{m-1}$, integration of
+$(t^{2k+1}h^m)'$ yields
+\[
+ \frac{M_{k+1}}{M_k}=\frac{2m(2k+1)}{2m+2k+1}.
+\]
+Using $k=1,2$ and \eqref{cubic} we obtain
+\[
+ \frac{\int h^{m-1}tu}{\int h^{m-1}u^2}
+ =\frac{M_1-M_2/(6m)}{M_1-M_2/(3m)+M_3/(36m^2)}
+ =\frac{12m^2+42m+30}{12m^2+36m+20}.
+\]
+Substituting $\Lambda_m=1+m/((m+1)(2m+1))$ in \eqref{ratio}
+proves the upper bound in \eqref{main}. For the final strict inequality,
+the difference
+\[
+ 2(2m^2+4m+1)(12m^2+36m+20)
+ -(m+1)(2m^2+16m+10)
+\]
+has strictly positive coefficients. The examples violate
+\eqref{proposed} for sufficiently large $j$ on the diagonal sequence.
+The lower bound follows from \eqref{trace} as above.
+\end{proof}
+
+\section{Refined bounds in high dimensions and in the plane}
+
+The cubic profile minimizes the loss in \eqref{trace}, but
+$-(h^{m-1}u')'/h^{m-1}=t$ differs from a multiple of $u$.
+A small change in its derivative improves the combined quotient.
+
+\begin{proposition}\label{asymptotic}
+As $n\to\infty$,
+\[
+ 0\le C_n-\frac n{n-1}\le C_n^{\rm E}-\frac n{n-1}
+ \le \frac1{16n^2}+O(n^{-3}).
+\]
+\end{proposition}
+
+\begin{proof}
+Put $w=t^2/(2m)$ and, for fixed $\theta\in\R$, choose the odd function
+\[
+ u_\theta'=h(1+\theta w),\qquad
+ u_\theta=t\left(1+\frac{\theta-1}{3}w-\frac{\theta}{5}w^2\right).
+\]
+The cutoff argument after \eqref{cubic} applies without change.
+Writing $c=1/(m+1)$, we have
+\[
+ \mathcal L u_\theta
+ =-\frac{m+1}{m}\,t\big(1-c\theta+(1+c)\theta w\big).
+\]
+For $j=m,m+1$ denote by $\E_j$ the average with respect to
+$t^2h^{j-1}\dd t$ on $(-L,L)$. The moment recurrence above gives
+\[
+ \E_j w^k=\prod_{\ell=0}^{k-1}\frac{3+2\ell}{2j+3+2\ell}.
+\]
+
+Define
+\begin{align*}
+ N_\theta&=\E_{m+1}\left[\big(1-c\theta+(1+c)\theta w\big)^2\right],\\
+ D_\theta&=\E_m\left[\left(1+\frac{\theta-1}{3}w-\frac{\theta}{5}w^2\right)^2\right] .
+\end{align*}
+The quotient of the two normalizing masses is
+$\int t^2 h^m/\int t^2h^{m-1}=1-\E_m w$.
+Consequently \eqref{mass} and \eqref{bulk} give
+\[
+ C_n^{\rm E}\le
+ \frac{(m+1)^2}{m^2\Lambda_m}
+ \left(1-\frac{3}{2m+3}\right)\frac{N_\theta}{D_\theta}.
+\]
+For $z=1/m$, the moments yield
+\begin{align*}
+ N_\theta&=1+\theta z+
+ \left(-\tfrac52\theta+\tfrac74\theta^2\right)z^2+O(z^3),\\
+ D_\theta&=1+(\theta-1)z+
+ \left(\tfrac{23}{12}-\tfrac{23}{6}\theta+\tfrac5{12}\theta^2\right)z^2+O(z^3).
+\end{align*}
+Substitution and division give
+\[
+ C_n^{\rm E}\le\frac{m+1}{m}+
+ \left(\frac1{12}+\frac{\theta}{3}+\frac{4\theta^2}{3}\right)z^2+O(z^3).
+\]
+The quadratic coefficient is minimized at $\theta=-1/8$, with value
+$1/16$. This proves the assertion since $m=n-1$.
+\end{proof}
+
+\begin{proposition}\label{plane}
+On plane domains the closure of the two boundary arcs gives
+\[
+ 2\le C_2\le C_2^{\rm E}\le
+ \frac{11079-9\sqrt{1378081}}{26\pi^2}
+ <\frac{336}{17\pi^2}<2.003 .
+\]
+\end{proposition}
+\begin{proof}
+For $m=1$ the exact closed-curve formula in Proposition~\ref{boundary}
+gives the iterated limit
+\[
+ \lim_{\delta\downarrow0}\lim_{\eps\downarrow0}
+ \eps^2\lambda_1(\partial\Omega_{\eps,\delta})=\frac{\pi^2}{8}.
+\]
+Using $\pi^2/8$ in place of $\Lambda_1$ in \eqref{ratio} gives
+$336/(17\pi^2)$. We can further minimize over the preceding
+fifth-degree family. Indeed $1-\E_1w=2/5$, and the moment formula gives
+\begin{align*}
+ \tfrac85 N_\theta&=\tfrac85+\tfrac{16}{35}\theta+\tfrac8{35}\theta^2,\\
+ D_\theta&=\tfrac{68}{105}+\tfrac8{45}\theta+\tfrac{244}{17325}\theta^2 .
+\end{align*}
+Consequently
+\[
+ \pi^2 C_2^{\rm E}\le
+ \inf_{\theta\in\R}
+ \frac{221760+63360\theta+31680\theta^2}
+      {11220+3080\theta+244\theta^2}.
+\]
+The denominator is a positive definite quadratic form in $(1,\theta)$.
+The infimum is the smaller generalized eigenvalue, since these directions
+are dense in the real projective line. Expanding the determinant gives
+$13z^2-11079z+213840=0$. Its smaller root yields the stated bound.
+The improvement over $\theta=0$ is strict since the quotient has
+nonzero derivative there.
+\end{proof}
+
+\section{Local optimal constants on round spheres}
+
+Let $K>0$ and let $\mathbb S^n_K$ be the round sphere of sectional
+curvature $K$. For $0<r<\pi/(4\sqrt K)$ write $C_{n,K}(r)$ for the
+infimum of $\xi_1/(\kappa\lambda_1)$ over geodesically convex domains
+whose closures lie in a given open geodesic ball of radius $r$ in
+$\mathbb S^n_K$, with real analytic boundary and strictly positive
+principal curvatures. Here and below we take $\kappa$ to be the least
+principal curvature, which minimizes the quotient for a fixed domain.
+
+\begin{theorem}\label{round}
+For every $K>0$ and every such $r$,
+\[
+ C_n\le C_{n,K}(r)\le C_n^{\rm E}.
+\]
+As $r\downarrow0$ we also have
+\[
+ \big(1-O_n(Kr^2)\big)C_n^{\rm E}\le C_{n,K}(r).
+\]
+Thus all the upper bounds on $C_n^{\rm E}$ hold in every open ball of
+$\mathbb S^n_K$, and the local optimal coefficients tend to the Euclidean
+one. The sharp coefficient in \eqref{trace} restricted to any such ball
+is $n/(n-1)$.
+\end{theorem}
+
+\subsection{Conformal change and the two quotients}
+
+For a metric $g$ on a fixed domain $\Omega$ write
+\begin{align*}
+ I_g(U)&=\int_\Omega(\Delta_g U)^2\dd V_g,\\
+ V_g(f)&=\min_{a\in\R}\int_{\partial\Omega}(f-a)^2\dd A_g,\qquad
+ J_g(f)=\int_{\partial\Omega}|\nabla_{\partial\Omega,g}f|^2\dd A_g .
+\end{align*}
+Subtracting the boundary mean from a Neumann function $U$ preserves
+its Laplacian and normal derivative. Thus $\xi_1=\inf I_g(U)/V_g(f)$
+over Neumann functions with nonconstant trace $f$, and
+$\lambda_1=\inf J_g(f)/V_g(f)$ over nonconstant boundary functions.
+The quotient for the trace inequality is $I_g(U)/(\kappa J_g(f))$.
+
+Use stereographic coordinates $X\in\R^n$ with origin at the center
+of the ball. With this choice of length scale the inverse projection is
+\[
+ \Phi_K(X)=\frac{1}{1+K|X|^2/4}
+ \left(X,\frac{1-K|X|^2/4}{\sqrt K}\right).
+\]
+Differentiation gives $\Phi_K^*g_{\mathbb S^n_K}=g_K$, where
+\[
+ g_\rho=e^{2\phi_\rho}g_{\rm E},\qquad
+ \phi_\rho(X)=-\log(1+\rho|X|^2/4).
+\]
+For $g=e^{2\phi}g_{\rm E}$ write $\nu_0$ and $\kappa_i^0$ for the
+Euclidean unit normal and principal curvatures. The normal and curvature
+formulas are
+\begin{equation}\label{conformal}
+ \nu_g=e^{-\phi}\nu_0,\qquad
+ \kappa_i^g=e^{-\phi}(\kappa_i^0+\partial_{\nu_0}\phi).
+\end{equation}
+Indeed the tangent derivative of $\nu_g$ for the new connection is
+$e^{-\phi}(\nabla_X\nu_0+(\partial_{\nu_0}\phi)X)$ on tangent vectors $X$.
+The Neumann condition is consequently the same for the two metrics.
+In Euclidean measure and derivatives the three forms become
+\begin{align}
+ I_g(U)&=\int_\Omega e^{(n-4)\phi}
+   \big(\Delta U+(n-2)\langle\nabla\phi,\nabla U\rangle\big)^2\dd X,
+   \label{change}\\
+ V_g(f)&=\min_{a\in\R}\int_{\partial\Omega} e^{m\phi}(f-a)^2\dd A,
+   \qquad
+ J_g(f)=\int_{\partial\Omega}e^{(m-2)\phi}|\nabla_{\partial\Omega}f|^2\dd A .
+   \nonumber
+\end{align}
+In particular, scaling the metric by $\ell^2$ multiplies $I,V,J$ by
+$\ell^{n-4},\ell^m,\ell^{m-2}$, respectively. The factors for
+$\xi_1,\lambda_1,\kappa$ are $\ell^{-3},\ell^{-2},\ell^{-1}$, so both
+normalized quotients are invariant.
+
+
+\subsection{Transfer to a prescribed curvature}
+
+\begin{proof}[Proof of Theorem~\ref{round}, upper bound and trace constant]
+Fix a bounded real analytic strictly convex Euclidean domain with
+$\kappa_0>0$. The map $X\mapsto\Phi_K(\ell X)$ pulls back the round
+metric to $\ell^2 g_{K\ell^2}$. For small $\ell>0$ the image lies in
+the given ball, and its principal curvatures are at least
+$\ell^{-1}(\kappa_0-o(1))$ by \eqref{conformal}. Its boundary is real
+analytic. It is geodesically convex as well. Indeed positive principal
+curvatures give local strict convexity by the signed distance function.
+Central projection of the open hemisphere onto a tangent plane takes
+short great-circle arcs to segments, so the projected closure is compact,
+connected and locally convex. A shortest path in this closure between
+two points is locally straight, hence is their segment. Pulling back
+gives geodesic convexity.
+
+On the fixed domain, $\phi_{K\ell^2}\to0$ smoothly. The last line of
+\eqref{change} gives two-sided factors tending uniformly to one for
+$J$ and $V$, since the comparison for $V$ holds before minimization
+for every $a$. Thus the boundary eigenvalue in the unscaled metric
+$g_{K\ell^2}$ converges to the Euclidean one. For each fixed admissible
+$U$, \eqref{change} also gives convergence of $I$. In particular,
+the odd tests on \eqref{domain} still have mean zero by reflection.
+For general tests the subtraction in $V$ imposes the new mean condition.
+
+Taking the upper limit for each fixed test before taking the infimum
+gives $C_{n,K}(r)\le C_n^{\rm E}$. The lower bound $C_n\le C_{n,K}(r)$
+holds since $\Ric=(n-1)Kg$. The same transfer of $I/(\kappa J)$
+proves sharpness in \eqref{trace}. In applying the argument to our thin
+domains, first fix the cutoff, the rounding parameter and the thickness.
+Only then choose $\ell$ sufficiently small to transfer the two quotients
+with error less than $1/j$ for the $j$th example. In particular the
+sectional curvature in the target remains exactly $K$ throughout.
+\end{proof}
+
+\subsection{The reverse comparison on small balls}
+
+\begin{proof}[Proof of the reverse comparison]
+Choose the stereographic origin at an interior point of the spherical
+domain. It now lies in the ball of radius $2r$ about that point. Its
+Euclidean image lies in $|X|\le R=2\tan(\sqrt K r)/\sqrt K$, by the
+radial distance formula for $\Phi_K$. Geodesic convexity makes this
+image star-shaped about zero. Hence $\langle X,\nu_0\rangle\ge0$ on
+its boundary, so $\partial_{\nu_0}\phi_K\le0$. By \eqref{conformal},
+\[
+ \kappa_0\ge(1+KR^2/4)^{-1}\kappa_g,\qquad g=g_K.
+\]
+In particular the Euclidean image is strictly convex, by the same local
+convexity argument, and has analytic boundary.
+
+To compare $I$ uniformly as the domains vary, observe that on a convex
+Euclidean domain of diameter $D$,
+\[
+ \|U-\overline U\|_2\le 2^{(n-1)/2}D\|\nabla U\|_2 ,
+\]
+where $\overline U$ is the volume mean. Indeed, integrate the square
+of the difference of two values over pairs of points and divide by
+twice the volume. Along the segment from $X$ to $Y$, Cauchy--Schwarz
+bounds the squared difference by
+$D^2\int_0^1|\nabla U((1-t)X+tY)|^2\dd t$.
+For $t\le1/2$ integrate first in $X$ and for $t\ge1/2$ first in $Y$.
+The inverse Jacobian in each case is at most $2^n$. Integration by
+parts with the Neumann condition now yields
+\[
+ \|\nabla U\|_2\le 2^{(n-1)/2}D\|\Delta U\|_2.
+\]
+Since $D\le2R$ and $|\nabla\phi_K|\le KR/2$, the first-order term in
+\eqref{change} has $L^2$ norm at most $O_n(KR^2)\|\Delta U\|_2$.
+All exponential factors there are $1+O_n(KR^2)$. Thus $I_g,V_g,J_g$
+are within relative error $O_n(KR^2)$ of their Euclidean values,
+uniformly over admissible functions. The same is true for $\lambda_1$.
+Combining with the curvature comparison and taking infima gives
+\[
+ C_{n,K}(r)\ge (1-O_n(KR^2))C_n^{\rm E}.
+\]
+As $R=O(r)$ for $\sqrt K r\to0$, this completes the proof of
+Theorem~\ref{round}.
+\end{proof}
+
+\subsection{Small domains in general ambient manifolds}
+
+\begin{corollary}\label{localric}
+Let $(N^n,g)$ have nonnegative Ricci curvature on a nonempty open set
+$O$. Among smooth domains with compact closure in $O$ and strictly positive principal curvatures, the
+infimum of $\xi_1/(\kappa\lambda_1)$ is at most $C_n^{\rm E}$ and the
+sharp coefficient in \eqref{trace} is $n/(n-1)$.
+\end{corollary}
+\begin{proof}
+Fix $p\in O$ and a bounded smooth Euclidean domain with positive
+principal curvatures. Identify $T_pN$ isometrically with $\R^n$.
+For small $\ell$ the map $X\mapsto\exp_p(\ell X)$ embeds its closure
+in a strongly convex normal neighborhood contained in $O$. Divide
+the pulled-back metric by $\ell^2$ and denote it by $g_\ell$.
+Then $g_\ell\to g_{\rm E}$ smoothly. The principal curvatures converge
+uniformly, and local convexity gives geodesic convexity for small $\ell$.
+Indeed in the scaled coordinates the intrinsic distance between any
+two points in the closed domain is bounded uniformly by using Euclidean
+segments. A shortest path is locally geodesic by local convexity. Its
+unscaled length is $O(\ell)$, less than the injectivity radius on a
+fixed compact neighborhood of $p$, so it minimizes in the ambient
+manifold. The energy and variance comparison on the boundary again
+gives $\lambda_1(g_\ell)\to\lambda_1(g_{\rm E})$.
+
+The change of metric can now tilt the normal. To correct a smooth
+Euclidean Neumann test $U$, let $d$ be signed Euclidean distance,
+positive outside, with nearest-point projection $P$ in a collar of
+the boundary. Choose a smooth cutoff $\chi$ equal to one near zero
+and supported in the collar. With $\nu_\ell$ the $g_\ell$-unit outward
+normal, set
+\[
+ U_\ell=U-\chi(d)d\left[\left(\frac{\partial_{\nu_\ell}U}
+                                    {\partial_{\nu_\ell}d}\right)\circ P\right].
+\]
+Use $U$ outside the collar. The denominator tends smoothly to one and
+the numerator to zero. Thus $U_\ell\to U$ in $C^2$, its trace is unchanged
+and $\partial_{\nu_\ell}U_\ell=0$. Subtract its boundary mean if needed.
+All three forms converge. Smooth Neumann tests suffice in \eqref{min}:
+one can extend evenly in boundary normal coordinates, mollify with
+an even kernel and use a partition of unity constant in the normal
+direction near the boundary. The even extension lies in $H^2$ because
+the normal derivative has zero trace. Scaling back and taking infima
+as in Theorem~\ref{round} proves the claims.
+\end{proof}
+
+\section*{Acknowledgment}
+
+I asked Astra, an AI assistant from OpenAI, to prioritize open problems
+with progress by several groups and to look for further uses of the
+methods in my earlier work. The starting point here was the distinction
+between section volume and boundary area in my work on collapsing
+balls \cite{N}. Astra identified the Wang--Xia conjecture, developed
+the Euclidean construction and the estimates, checked the calculations
+and literature, and drafted the manuscript.
+
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2bp}
+\setlength{\parsep}{0pt}
+\raggedright
+
+\bibitem{He}
+Z. He,
+A positively Ricci curved counterexample to the Wang--Xia biharmonic Steklov conjecture,
+\href{https://worldresearchstate.com/research/papers/WRS-P003464/v/1/}{WRS-P003464-v1}, 4 December 2026.
+
+\bibitem{LXZ}
+Z. Lv, C. Xiong and Y. Zou,
+Scaling inequalities for Steklov eigenvalues in space forms and sharp
+eigenvalue estimates on warped product manifolds,
+\arxiv{2512.22885}, 2025.
+
+\bibitem{N}
+Z. Nie,
+Sharpness of the Fraser--Li Steklov bound and the Escobar problem on
+collapsing balls, \href{https://ghoulrabbit.github.io/sharp-steklov-collapsing-balls/}{preprint}, 2026.
+
+\bibitem{Reilly}
+R. C. Reilly,
+Applications of the Hessian operator in a Riemannian manifold,
+Indiana Univ. Math. J. \textbf{26} (1977), 459--472.
+
+\bibitem{WX}
+Q. Wang and C. Xia,
+Sharp lower bounds for the first eigenvalues of the bi-Laplace operator,
+\arxiv{1802.05502v5}.
+
+\bibitem{XW}
+C. Xia and Q. Wang,
+Inequalities for the Steklov eigenvalues,
+Chaos Solitons Fractals \textbf{48} (2013), 61--67.
+\arxiv{1006.1154}.
+
+\bibitem{X}
+C. Xiong,
+On the spectra of three Steklov eigenvalue problems on warped product
+manifolds, J. Geom. Anal. \textbf{32} (2022), Paper No.~153.
+\arxiv{1902.00656}.
+
+\end{thebibliography}
+\end{document}
